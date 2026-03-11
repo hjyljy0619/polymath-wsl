@@ -1,0 +1,37 @@
+{
+  "alpha_strategist": {
+    "wins": 0,
+    "attempts": 0,
+    "score": 1.0
+  },
+  "risk_manager": {
+    "wins": 4,
+    "attempts": 4,
+    "score": 1.03709875
+  },
+  "regime_trader": {
+    "wins": 0,
+    "attempts": 0,
+    "score": 1.0
+  },
+  "execution_specialist": {
+    "wins": 0,
+    "attempts": 0,
+    "score": 1.0
+  },
+  "fundamental_analyst": {
+    "wins": 0,
+    "attempts": 0,
+    "score": 1.0
+  },
+  "crisis_manager": {
+    "wins": 0,
+    "attempts": 0,
+    "score": 1.0
+  },
+  "red_team": {
+    "wins": 0,
+    "attempts": 0,
+    "score": 1.0
+  }
+}

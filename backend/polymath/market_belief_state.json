@@ -1,0 +1,97 @@
+{
+  "current_state": {
+    "regime": "CAUTION",
+    "vix": 15.745534676377048,
+    "vix_percentile": 0.2756186922226322,
+    "realized_vol": 0.0955029784038865,
+    "trend_strength": 0.011775438626847635,
+    "trend_direction": "NEUTRAL",
+    "momentum_breadth": 0.5,
+    "credit_spread": 0.0058476792643599,
+    "dollar_trend": 0.007072185539542582,
+    "rate_trend": 0.0007244195254850076,
+    "sentiment_score": 0.5660548009999999,
+    "timestamp": "2026-01-22T09:09:15.656925",
+    "data_quality": 1.0
+  },
+  "history": [
+    {
+      "timestamp": "2025-12-30T09:48:52.031028",
+      "regime": "RISK_ON",
+      "vix": 14.199999809265137,
+      "sentiment": 0.65
+    },
+    {
+      "timestamp": "2025-12-30T09:53:54.615755",
+      "regime": "RISK_ON",
+      "vix": 14.199999809265137,
+      "sentiment": 0.6499999999999999
+    },
+    {
+      "timestamp": "2025-12-31T18:56:45.349951",
+      "regime": "RISK_ON",
+      "vix": 14.40099983215332,
+      "sentiment": 0.6499999999999999
+    },
+    {
+      "timestamp": "2026-01-02T14:02:42.744095",
+      "regime": "RISK_ON",
+      "vix": 14.565699825286863,
+      "sentiment": 0.6499999999999999
+    },
+    {
+      "timestamp": "2026-01-05T15:18:01.019538",
+      "regime": "RISK_ON",
+      "vix": 14.548989946365353,
+      "sentiment": 0.6499999999999999
+    },
+    {
+      "timestamp": "2026-01-06T19:34:56.221267",
+      "regime": "CAUTION",
+      "vix": 14.726293065452573,
+      "sentiment": 0.6199999999999999
+    },
+    {
+      "timestamp": "2026-01-07T20:28:23.916804",
+      "regime": "CAUTION",
+      "vix": 14.850405248813626,
+      "sentiment": 0.5989999999999999
+    },
+    {
+      "timestamp": "2026-01-08T08:53:05.676163",
+      "regime": "CAUTION",
+      "vix": 15.009283708501812,
+      "sentiment": 0.5842999999999999
+    },
+    {
+      "timestamp": "2026-01-09T09:49:00.157816",
+      "regime": "CAUTION",
+      "vix": 15.141498538730808,
+      "sentiment": 0.5740099999999999
+    },
+    {
+      "timestamp": "2026-01-12T16:35:06.393732",
+      "regime": "RISK_ON",
+      "vix": 14.946048908447015,
+      "sentiment": 0.5968069999999999
+    },
+    {
+      "timestamp": "2026-01-13T09:25:58.854316",
+      "regime": "CAUTION",
+      "vix": 14.998234201580633,
+      "sentiment": 0.5827648999999999
+    },
+    {
+      "timestamp": "2026-01-16T15:06:53.330337",
+      "regime": "CAUTION",
+      "vix": 15.25076398688281,
+      "sentiment": 0.5729354299999999
+    },
+    {
+      "timestamp": "2026-01-22T09:09:15.656925",
+      "regime": "CAUTION",
+      "vix": 15.745534676377048,
+      "sentiment": 0.5660548009999999
+    }
+  ]
+}

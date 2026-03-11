@@ -1,0 +1,44 @@
+{
+  "id": "0334bd63",
+  "timestamp": "2026-01-15 17:43:53",
+  "message": "안녕",
+  "answer": "오늘도 반갑습니다. 하지만 계속 '안녕'만 말하시는 것 같아, 저와 대화하실 내용을 말씀해주세요.",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-01-26T18:25:07.000266",
+  "markets": [
+    "US"
+  ],
+  "v34_data": {
+    "file": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260126_1338.xlsx",
+    "generated_ts": "20260126_1338",
+    "top_picks": [
+      {
+        "ticker": "440110.KQ",
+        "Reason": "Low Volume",
+        "Score": 0,
+        "Weight": 0,
+        "Investment_Point": "[Watchlist] Near-miss candidate"
+      }
+    ]
+  },
+  "data": {
+    "US": {
+      "INDICES": {
+        "S&P 500": 6915.61,
+        "NASDAQ": 23501.24,
+        "DOW": 49098.71,
+        "RUSSELL 2000": 2669.16,
+        "VIX": 16.66
+      },
+      "ETFS": {
+        "SPY": 689.23,
+        "QQQ": 622.72,
+        "IWM": 264.81,
+        "SOXX": 344.71,
+        "ARKK": 80.7
+      },
+      "BONDS": {
+        "TLT": 87.93,
+        "IEF": 95.95,
+        "HYG": 81.14,
+        "LQD": 110.84
+      },
+      "COMMODITIES": {
+        "GOLD": 5090.1,
+        "SILVER": 109.54,
+        "OIL": 61.14
+      },
+      "FX": {
+        "DXY": 97.18
+      }
+    }
+  },
+  "snapshot_id": "market_20260126_182512",
+  "created_at": "2026-01-26T18:25:12.775595"
+}

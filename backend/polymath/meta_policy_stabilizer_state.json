@@ -1,0 +1,49 @@
+{
+  "current_weights": {
+    "momentum": 0.4639,
+    "value": 0.3093,
+    "quality": 0.2268
+  },
+  "history": [
+    {
+      "timestamp": "2025-12-31T17:54:59.990645",
+      "before": {
+        "momentum": 0.4,
+        "value": 0.35,
+        "quality": 0.25
+      },
+      "after": {
+        "momentum": 0.4639,
+        "value": 0.3093,
+        "quality": 0.2268
+      },
+      "proposed": {
+        "momentum": 0.8,
+        "value": 0.1,
+        "quality": 0.1
+      }
+    },
+    {
+      "timestamp": "2025-12-31T18:30:43.119860",
+      "before": {
+        "momentum": 0.4,
+        "value": 0.35,
+        "quality": 0.25
+      },
+      "after": {
+        "momentum": 0.4639,
+        "value": 0.3093,
+        "quality": 0.2268
+      },
+      "proposed": {
+        "momentum": 0.8,
+        "value": 0.1,
+        "quality": 0.1
+      }
+    }
+  ],
+  "consecutive_losses": 6,
+  "stable_mode": false,
+  "last_update": "2025-12-31T18:30:43.119860",
+  "samples_collected": 62
+}

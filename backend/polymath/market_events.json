@@ -1,0 +1,122 @@
+[
+    {
+        "date": "2026-01-28",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-03-18",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-05-06",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-06-17",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-07-29",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-09-16",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-11-04",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-12-16",
+        "event_type": "FOMC",
+        "description": "Federal Reserve Meeting",
+        "impact_level": 3
+    },
+    {
+        "date": "2026-01-16",
+        "event_type": "OPEX",
+        "description": "Options Expiry Jan",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-02-20",
+        "event_type": "OPEX",
+        "description": "Options Expiry Feb",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-03-20",
+        "event_type": "OPEX",
+        "description": "Options Expiry Mar",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-04-17",
+        "event_type": "OPEX",
+        "description": "Options Expiry Apr",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-05-15",
+        "event_type": "OPEX",
+        "description": "Options Expiry May",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-06-19",
+        "event_type": "OPEX",
+        "description": "Options Expiry Jun",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-07-17",
+        "event_type": "OPEX",
+        "description": "Options Expiry Jul",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-08-21",
+        "event_type": "OPEX",
+        "description": "Options Expiry Aug",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-09-18",
+        "event_type": "OPEX",
+        "description": "Options Expiry Sep",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-10-16",
+        "event_type": "OPEX",
+        "description": "Options Expiry Oct",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-11-20",
+        "event_type": "OPEX",
+        "description": "Options Expiry Nov",
+        "impact_level": 2
+    },
+    {
+        "date": "2026-12-18",
+        "event_type": "OPEX",
+        "description": "Options Expiry Dec",
+        "impact_level": 2
+    }
+]

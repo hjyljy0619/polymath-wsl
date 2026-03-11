@@ -1,0 +1,139 @@
+{
+  "lenses": [
+    {
+      "id": "physics",
+      "name": "🔬 물리학",
+      "key_question": "시스템의 평형 상태와 작용하는 힘은?"
+    },
+    {
+      "id": "economics",
+      "name": "💰 경제학",
+      "key_question": "누가 어떤 동기로 움직이며, 비용과 효용은?"
+    },
+    {
+      "id": "psychology",
+      "name": "🧠 심리학",
+      "key_question": "어떤 인지적 기제와 욕망이 작동하나?"
+    },
+    {
+      "id": "philosophy",
+      "name": "📜 철학",
+      "key_question": "이 현상의 본질과 윤리적 함의는?"
+    },
+    {
+      "id": "art",
+      "name": "🎨 예술/미술",
+      "key_question": "어떤 미적 가치와 감정적 공명이 있나?"
+    },
+    {
+      "id": "business",
+      "name": "💼 비즈니스",
+      "key_question": "어떻게 가치를 창출하고 수익화하나?"
+    },
+    {
+      "id": "computer_science",
+      "name": "💻 전산학/코딩",
+      "key_question": "알고리즘적 논리와 시스템 구조는?"
+    },
+    {
+      "id": "accounting",
+      "name": "📊 회계학",
+      "key_question": "숫자로 증명되는 재무적 실체는?"
+    },
+    {
+      "id": "music",
+      "name": "🎵 음악",
+      "key_question": "리듬, 선율, 조화가 주는 시사점은?"
+    },
+    {
+      "id": "pe",
+      "name": "🏃 체육",
+      "key_question": "신체적 역학, 훈련, 경쟁의 원리는?"
+    },
+    {
+      "id": "admin",
+      "name": "🏛️ 행정학",
+      "key_question": "조직의 효율성과 공공의 이익은?"
+    },
+    {
+      "id": "sociology",
+      "name": "👥 사회학",
+      "key_question": "집단 행동과 사회적 구조의 영향은?"
+    },
+    {
+      "id": "myeongri",
+      "name": "🔮 명리학",
+      "key_question": "운명의 흐름과 음양오행의 조화는?"
+    },
+    {
+      "id": "occult",
+      "name": "👻 심령학",
+      "key_question": "보이지 않는 정신적, 영적 차원의 작용은?"
+    },
+    {
+      "id": "biology",
+      "name": "🧬 생물학",
+      "key_question": "진화적 생존 전략과 생명 현상은?"
+    },
+    {
+      "id": "earth_science",
+      "name": "🌍 지구과학",
+      "key_question": "거시적 환경 변화와 자연의 순환은?"
+    },
+    {
+      "id": "religion",
+      "name": "🙏 종교학",
+      "key_question": "믿음, 의례, 초월적 가치의 의미는?"
+    },
+    {
+      "id": "anthropology",
+      "name": "🗿 인류학",
+      "key_question": "인간 문화의 다양성과 보편적 행동 양식은?"
+    },
+    {
+      "id": "dance",
+      "name": "💃 무용",
+      "key_question": "움직임의 언어와 신체적 표현은?"
+    },
+    {
+      "id": "theater",
+      "name": "🎭 연극",
+      "key_question": "역할 연기, 서사, 무대 위의 갈등은?"
+    },
+    {
+      "id": "chemistry",
+      "name": "🧪 화학",
+      "key_question": "물질의 변화, 반응, 결합의 원리는?"
+    },
+    {
+      "id": "math",
+      "name": "📐 수학",
+      "key_question": "패턴, 구조, 논리적 정합성은?"
+    },
+    {
+      "id": "astronomy",
+      "name": "🌌 천문학",
+      "key_question": "우주적 관점과 절대적 시간/공간은?"
+    },
+    {
+      "id": "literature",
+      "name": "📚 문학",
+      "key_question": "서사, 은유, 인간 조건에 대한 비평은?"
+    },
+    {
+      "id": "linguistics",
+      "name": "🗣️ 언어학",
+      "key_question": "소통의 구조, 의미 전달, 기호의 작용은?"
+    },
+    {
+      "id": "law",
+      "name": "⚖️ 법학",
+      "key_question": "규범, 권리, 정의의 기준은?"
+    },
+    {
+      "id": "film",
+      "name": "🎬 영화",
+      "key_question": "시각적 스토리텔링과 몽타주의 효과는?"
+    }
+  ]
+}

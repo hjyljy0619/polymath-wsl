@@ -1,0 +1,44 @@
+{
+  "id": "a02289ed",
+  "timestamp": "2026-01-16 16:11:30",
+  "message": "안녕",
+  "answer": "안녕하세요! 한정윤님! 반갑습니다. 어떻게 지내세요?",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

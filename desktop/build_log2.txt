@@ -1,0 +1,89 @@
+﻿node.exe :    Compiling polymath_pro v0.3.0 (C:
+\Polymath\desktop\src-tauri)
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Prog
+ram Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  
+     Compiling po...ktop\src-tauri):String) [  
+  ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandErr 
+   or
+ 
+warning: unused import: `std::collections::Hash
+Map`
+ --> src\main.rs:7:5
+  |
+7 | use std::collections::HashMap;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#
+[warn(unused)]`) on by default
+
+error[E0599]: no method named `state` found for
+ mutable reference `&mut tauri::App` in the cur
+rent scope
+  --> src\main.rs:55:29
+   |
+55 |             let state = app.state::<Backen
+dChild>();
+   |                             ^^^^^
+   |
+   = help: items from traits can only be used i
+f the trait is in scope
+help: trait `Manager` which provides `state` is
+ implemented but not in scope; perhaps you want
+ to import it
+   |
+ 6 + use tauri::Manager;
+   |
+help: there is a method `try_state` with a simi
+lar name
+   |
+55 |             let state = app.try_state::<Ba
+ckendChild>();
+   |                             ++++
+
+error[E0599]: no method named `app_handle` foun
+d for reference `&Window` in the current scope
+  --> src\main.rs:71:34
+   |
+71 |         let app = event.window().app_handl
+e();
+   |                                  ^^^^^^^^^
+^ private field, not a method
+   |
+   = help: items from traits can only be used i
+f the trait is in scope
+help: trait `Manager` which provides `app_handl
+e` is implemented but not in scope; perhaps you
+ want to import it
+   |
+ 6 + use tauri::Manager;
+   |
+help: there is a method `managed_app_handle` wi
+th a similar name
+   |
+71 |         let app = event.window().managed_a
+pp_handle();
+   |                                  ++++++++
+
+error[E0282]: type annotations needed
+  --> src\main.rs:74:21
+   |
+74 |             let _ = child.kill();
+   |                     ^^^^^ cannot infer typ
+e
+
+Some errors have detailed explanations: E0282, 
+E0599.
+For more information about an error, try `rustc
+ --explain E0282`.
+warning: `polymath_pro` (bin "polymath_pro") ge
+nerated 1 warning
+error: could not compile `polymath_pro` (bin "p
+olymath_pro") due to 3 previous errors; 1 warni
+ng emitted
+       Error failed to build app: failed to bui
+ld app

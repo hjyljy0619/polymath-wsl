@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polymath Pro UI Preview (Beige Theme)</title>
+    <style>
+        :root {
+            /* Warm Beige Theme (Antigravity Style) */
+            --bg: #fdfbf7;
+            --panel: #f2efe9;
+            --panel-border: #e6e2d8;
+            --text-primary: #33312e;
+            --text-secondary: #8a8680;
+            --accent-green: #4ade80;
+            --accent-blue: #60a5fa;
+            --accent-yellow: #facc15;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-primary);
+            font-family: var(--font-family);
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .app-container {
+            width: 1200px;
+            height: 800px;
+            background: var(--bg);
+            border: 1px solid var(--panel-border);
+            border-radius: 12px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+            display: grid;
+            grid-template-columns: 260px 1fr 300px; /* Sidebar, Chat, Panel */
+            overflow: hidden;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background: var(--panel);
+            border-right: 1px solid var(--panel-border);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .sidebar-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .sidebar-item {
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            color: var(--text-primary);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sidebar-item:hover, .sidebar-item.active {
+            background: rgba(0,0,0,0.03);
+            font-weight: 600;
+        }
+
+        /* Main Chat */
+        .chat-area {
+            display: flex;
+            flex-direction: column;
+            background: var(--bg);
+        }
+
+        /* HEADER */
+        .chat-header {
+            height: 60px;
+            border-bottom: 1px solid var(--panel-border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 24px;
+        }
+        .app-logo {
+            font-size: 18px;
+            font-weight: 800; /* Bold as requested */
+            color: var(--text-primary);
+        }
+        .status-indicators {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .status-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--text-secondary);
+        }
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+        .dot.green { background: var(--accent-green); box-shadow: 0 0 8px var(--accent-green); }
+        .dot.blue { background: var(--accent-blue); }
+        .dot.yellow { background: var(--accent-yellow); }
+
+        /* MESSAGE LIST */
+        .message-list {
+            flex: 1;
+            padding: 24px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .message {
+            max-width: 80%;
+            padding: 16px 20px;
+            border-radius: 18px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .message.user {
+            align-self: flex-end;
+            background: #e6e2d8; /* Darker Beige */
+            color: var(--text-primary);
+            border-bottom-right-radius: 4px;
+        }
+        .message.ai {
+            align-self: flex-start;
+            background: #ffffff;
+            border: 1px solid var(--panel-border);
+            border-bottom-left-radius: 4px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+
+        /* FOOTER / INPUT */
+        .chat-footer {
+            padding: 20px 24px;
+            border-top: 1px solid var(--panel-border);
+            background: var(--bg);
+        }
+        
+        /* FUNCTION KEYS (The Logic Buttons) */
+        .function-keys {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+        .fn-btn {
+            background: var(--panel);
+            border: 1px solid var(--panel-border);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .fn-btn:hover {
+            border-color: #ccc;
+            color: var(--text-primary);
+        }
+        .fn-btn.active {
+            background: var(--text-primary);
+            color: white;
+            border-color: var(--text-primary);
+        }
+
+        .input-box {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid var(--panel-border);
+            background: white;
+            font-size: 15px;
+            outline: none;
+            color: var(--text-primary);
+        }
+        .input-box::placeholder {
+            color: #ccc;
+        }
+
+        /* Right Panel */
+        .right-panel {
+            background: var(--bg);
+            border-left: 1px solid var(--panel-border);
+            padding: 20px;
+        }
+        .panel-card {
+            background: var(--panel);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+        .panel-header {
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-secondary);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+            <div class="sidebar-title">Workspace</div>
+            <div class="sidebar-item active">📂 Explorer</div>
+            <div class="sidebar-item">📜 History</div>
+            <div class="sidebar-item">🧩 Templates</div>
+            
+            <div style="flex:1"></div>
+            
+            <div class="sidebar-title">Shortcuts</div>
+            <div class="sidebar-item">Analyze File</div>
+            <div class="sidebar-item">Export Report</div>
+        </div>
+
+        <!-- CENTER CHAT -->
+        <div class="chat-area">
+            <!-- HEADER with 3-Model Indicators -->
+            <div class="chat-header">
+                <div class="app-logo">Polymath Pro</div>
+                <div class="status-indicators">
+                    <div class="status-item"><div class="dot green"></div> Builder</div>
+                    <div class="status-item"><div class="dot blue"></div> Auditor</div>
+                    <div class="status-item"><div class="dot yellow"></div> Learner</div>
+                </div>
+            </div>
+
+            <!-- MESSAGES -->
+            <div class="message-list">
+                <div class="message user">
+                    UI 디자인을 베이지 톤으로 바꾸고, 로직 제어 버튼을 만들어줘.
+                </div>
+                <div class="message ai">
+                    <strong>Logic Plan:</strong><br>
+                    1. Update `globals.css` with warm beige variables.<br>
+                    2. Add Function Keys to `page.tsx`.<br><br>
+                    요청하신 대로 <strong>Warm Beige Minimalist</strong> 테마를 적용하고, 하단에 로직 제어 키를 추가했습니다.
+                </div>
+            </div>
+
+            <!-- FOOTER with Function Keys -->
+            <div class="chat-footer">
+                <!-- LOGIC FUNCTION KEYS -->
+                <div class="function-keys">
+                    <button class="fn-btn active">🔄 Auto Loop: ON</button>
+                    <button class="fn-btn">⚖️ Audit Mode</button>
+                    <button class="fn-btn">🧪 Test Gate</button>
+                    <button class="fn-btn">🧬 Evolution</button>
+                </div>
+
+                <input type="text" class="input-box" placeholder="메시지를 입력하세요... (Enter 전송 / Shift+Enter 줄바꿈)">
+            </div>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="right-panel">
+            <div class="panel-card">
+                <div class="panel-header">CONTEXT</div>
+                <div style="font-size:12px; color:#8a8680;">
+                    File: page.tsx<br>
+                    File: globals.css
+                </div>
+            </div>
+            
+            <div class="panel-card">
+                <div class="panel-header">ROUTING LOG</div>
+                <div style="font-size:12px; color:#8a8680;">
+                    [User] -> Intent: UI_DESIGN<br>
+                    [Router] -> Builder (32B)
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

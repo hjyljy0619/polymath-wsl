@@ -1,0 +1,92 @@
+{
+  "name": "replay_neutral_acceleration_guardrail",
+  "news_items": [
+    {
+      "title": "Inflation expectations stay elevated",
+      "snippet": "No policy truce has been announced."
+    },
+    {
+      "title": "Macro desk flags valuation sensitivity",
+      "snippet": "Teams remain cautious ahead of updates."
+    }
+  ],
+  "pool": {
+    "sources": [
+      "fixture_boundary"
+    ],
+    "records": [
+      {
+        "ticker": "AAPL",
+        "score": 7.0,
+        "abstain": false,
+        "liquidity_flag": "good",
+        "signal_text": "range bound but resilient demand"
+      }
+    ]
+  },
+  "expected_summary": {
+    "market_gate": {
+      "regime": "neutral",
+      "regime_label": "Neutral",
+      "risk_score": 1,
+      "top_pick_enabled": true,
+      "new_buy_allowed": true
+    },
+    "top_picks": {
+      "kr": null,
+      "us": null,
+      "overall": null
+    },
+    "kr7": [
+      "005930.KS",
+      "000660.KS",
+      "373220.KS",
+      "005380.KS",
+      "IEF",
+      "BIL",
+      "EWY"
+    ],
+    "us7": [
+      "AAPL",
+      "MSFT",
+      "NVDA",
+      "AMZN",
+      "GOOGL",
+      "IEF",
+      "BIL"
+    ],
+    "selection_formula": "composite = 0.45*score + 0.20*liquidity + 0.15*sector_diversification + 0.20*acceleration",
+    "status_counts": {
+      "kr": {
+        "BUY": 0,
+        "WATCH": 4,
+        "HEDGE": 3
+      },
+      "us": {
+        "BUY": 0,
+        "WATCH": 5,
+        "HEDGE": 2
+      },
+      "all": {
+        "BUY": 0,
+        "WATCH": 9,
+        "HEDGE": 5
+      }
+    },
+    "equity_buy_tickers": {
+      "kr": [],
+      "us": []
+    },
+    "defensive_hedge_tickers": {
+      "kr": [
+        "IEF",
+        "BIL",
+        "EWY"
+      ],
+      "us": [
+        "IEF",
+        "BIL"
+      ]
+    }
+  }
+}

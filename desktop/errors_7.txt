@@ -1,0 +1,7 @@
+error: proc macro panicked
+error[E0432]: unresolved import `tauri::api::process::Child`
+error[E0599]: no method named `env` found for struct `tauri::api::process::Command` in the current scope
+error[E0282]: type annotations needed
+Some errors have detailed explanations: E0282, E0432, E0599.
+For more information about an error, try `rustc --explain E0282`.
+error: could not compile `polymath_pro` (bin "polymath_pro") due to 4 previous errors

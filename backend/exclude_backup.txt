@@ -1,0 +1,10 @@
+.git\
+.vscode\
+__pycache__\
+ai_analysis_cache\
+backup_*\
+logs\
+pyinstaller\
+temp_patch_*\
+tmp_*\
+polymath_patch_v29_emergence_sharpener.zip

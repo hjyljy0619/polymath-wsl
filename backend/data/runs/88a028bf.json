@@ -1,0 +1,44 @@
+{
+  "id": "88a028bf",
+  "timestamp": "2026-01-22 14:27:04",
+  "message": "오늘의 창발적 내용은 뭐지?",
+  "answer": "## 창발적 아이디어 생성 중 문제가 발생했어요\n\n죄송해요, 오늘의 창발적 인사이트를 생성하는 중에 일시적인 문제가 있었어요.\n\n**문제 원인** name 'lens_names' is not defined\n\n**대안**\n- 잠시 후 다시 시도해주세요\n- 더 구체적인 질문을 해주시면 도움이 될 수 있어요 (예: \"AI 시장 전망 분석해줘\")\n\n기술적 문제가 지속되면 백엔드 로그를 확인해주세요.",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

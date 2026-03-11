@@ -1,0 +1,38 @@
+{
+  "backtest_equity_curve.csv": {
+    "fingerprint": "e46592f21880ca47",
+    "path": "C:\\Polymath\\backend\\data\\datasets\\backtest_equity_curve.csv",
+    "preview": "[DATASET:CSV] backtest_equity_curve.csv\nt,v\n0,100\n1,101",
+    "ts": 1770289383.3230476
+  },
+  "hrp_dendrogram.json": {
+    "fingerprint": "98848010d1ebf657",
+    "path": "C:\\Polymath\\backend\\data\\datasets\\hrp_dendrogram.json",
+    "preview": "[DATASET:JSON] hrp_dendrogram.json\n{\"nodes\": []}",
+    "ts": 1770289383.3300297
+  },
+  "portfolio_metrics.parquet": {
+    "fingerprint": "9ca1351cfb0eb982",
+    "path": "C:\\Polymath\\backend\\data\\datasets\\portfolio_metrics.parquet",
+    "preview": "[DATASET:PARQUET] portfolio_metrics.parquet\n(미리보기 실패: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.\nA suitable version of pyarrow or fastparquet is required for parquet support.\nTrying to import the above resulted in these errors:\n - `Import pyarrow` failed. pyarrow is required for parquet support. Use pip or conda to install the pyarrow package.\n - `Import fastparquet` failed. fastparquet is required for parquet support. Use pip or conda to install the fastparquet package.)",
+    "ts": 1770289383.3300297
+  },
+  "prices_US_top20.csv": {
+    "fingerprint": "03c68c8dda3e9547",
+    "path": "C:\\Polymath\\backend\\data\\datasets\\prices_US_top20.csv",
+    "preview": "[DATASET:CSV] prices_US_top20.csv\ndate,AAA,BBB\n2026-01-01,100,200",
+    "ts": 1770289383.3305724
+  },
+  "risk_regime_log.jsonl": {
+    "fingerprint": "ae9d8f4ebc921a58",
+    "path": "C:\\Polymath\\backend\\data\\datasets\\risk_regime_log.jsonl",
+    "preview": "[DATASET:JSON] risk_regime_log.jsonl\n{\"t\":0,\"regime\":\"MID\"}\n",
+    "ts": 1770289383.3305724
+  },
+  "run_2026-01-12_1414.json": {
+    "fingerprint": "db3b4f575302eea4",
+    "path": "C:\\Polymath\\backend\\data\\datasets\\run_2026-01-12_1414.json",
+    "preview": "[DATASET:JSON] run_2026-01-12_1414.json\n{\n  \"note\": \"placeholder\"\n}",
+    "ts": 1770289383.3359494
+  }
+}

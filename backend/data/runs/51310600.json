@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "51310600",
+  "created_at": "2026-01-29T19:34:38.197629",
+  "input": {
+    "user_message": "오늘 창발적 아이디어는 뭐야?",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "## 🔎 Evidence Status\n- MarketSnapshot: ✅ (symbols=25)\n- GlobalNews: ✅ / Themes: ✅\n- v34: STALE (candidates=1, age=77. 8h, file=C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260126_1338. xlsx)\n- v34_note: v34 결과 파일이 오늘 생성된 것이 아닙니다. 최신 후보를 위해 오늘 스크리너를 실행하는 것이 좋습니다. 다음은 교정된 초안입니다. # 🏆 [[TICKER_REMOVED]] [TICKER_REMOVED] (Score: 0-100)\nstatus: [TICKER_REMOVED]\n\n## 🎯 제안 테마(중복 금지)\n- theme: 기타/혼합\n- regions: KR\n\n## 💡 한 줄 가설\n2026년 1월 29일, 중국과 영국의 관계를 재 thiết립하는 데 대한 기대. ## 🧩 Non-consensus Edge (왜 시장이 놓치는가)\n중국과 영국은 과거에 많은 무역 및 투자 협상을 통해 강력한 관계를 맺었지만, 최근 몇 년 동안 그들은 서로 다른 경제와 정치적 관점을 가지고 있었습니다. 중국이 미국의 지배를 주도하는 세계 경제에서 탈출하고, 영국은 유럽 연합의 핵심국으로서의 역할을 유지하고 있습니다. 이러한 차이점은 중국과 영국의 관계에 대한 시장이 놓치는 가설입니다. ## 🕸️ 2차/3차 효과 맵 (Hidden Winners/Losers)\n중국과 영국의 관계가 재 thiết립되면, 유럽 연합과 미국이 이 지역에서 강력한 역할을하는 것에 대한 우려가 줄어들 수 있습니다. 그러나 중국은 세계 경제에서 더 큰 역할을 할 수 있게 되고, 영국은 영국의 산업 및 무역을 장려할 수 있는 기회를 얻을 수 있습니다. ## 📌 근거 (Evidence) - 최소 3개\n1. [TICKER_REMOVED]: \"[TICKER_REMOVED] and China must build 'more sophisticated relationship', Starmer tells Xi\" (2026년 1월 29일)\n2. [TICKER_REMOVED]: \"China and the [TICKER_REMOVED] are attempting to reset their relationship — here's how\" (2026년 1월 29일)\n3. [TICKER_REMOVED]: \"Trump warns Iran 'time is running out' for nuclear deal as US military builds up in Gulf\" (2026년 1월 29일)\n\n## 🧪 검증 루틴 (내일/1주/1달) + 데이터/지표\n- 내일: 중국과 영국의 관계가 재 thiết립되면, 유럽 연합과 미국이 이 지역에서 강력한 역할을하는 것에 대한 우려가 줄어들 수 있습니다. - 1주: 중국은 세계 경제에서 더 큰 역할을 할 수 있게 되고, 영국은 영국의 산업 및 무역을 장려할 수 있는 기회를 얻을 수 있습니다. - 1달: 중국과 영국의 관계가 재 thiết립되면, 세계 경제에 대한 중국의 influence가 증가할 수 있습니다. ## 🧯 반증 조건 (최소 3개)\n1. 중국은 세계 경제에서 더 큰 역할을 할 수 있게 되고, 영국은 영국의 산업 및 무역을 장려할 수 있는 기회를 얻을 수 있습니다. 2. 미국과 유럽 연합이 중국에 대한 우려가 줄어들 수 있습니다. 3. 영국은 영국의 산업 및 무역을 장려할 수 있는 기회를 얻을 수 있습니다. ## 🧭 실행 계획\n- 진입: 가격 또는 %로 가격을 설정합니다. - 손절: 가격 또는 %로 가격을 설정합니다. - 익절: 가격 또는 %로 가격을 설정합니다. - 보유 기간: 6개월 또는 12개월로 보유 기간을 설정합니다. ## ⚠️ 리스크/대응 (최소 5개)\n1. 중국은 세계 경제에서 더 큰 역할을 할 수 있게 되고, 영국은 영국의 산업 및 무역을 장려할 수 있는 기회를 얻을 수 있습니다. 2. 미국과 유럽 연합이 중국에 대한 우려가 줄어들 수 있습니다. 3. 영국은 영국의 산업 및 무역을 장려할 수 있는 기회를 얻을 수 있습니다. 4. 세계 경제에 대한 중국의 influence가 증가할 수 있습니다. 5. 영국의 산업 및 무역이 장려될 수 있게 됩니다. ## 🔗 v34 연계 (status/note/다음 액션)\n- status: [TICKER_REMOVED]\n- note: v34 결과 파일이 오늘 생성된 것이 아닙니다. 최신 후보를 위해 오늘 스크리너를 실행하는 것이 좋습니다. - file: C\\\\Polymath\\\\backend\\\\polymath\\\\screen_output\\\\SuperScreener_v34_ProAI_20260126_1338. xlsx\n- generated_ts: 20260126_1338\n\n## 🏷️ Outcome 라벨링(진화 학습)\n오늘 생성된 4카드에 대해 결과를 라벨링하면, 다음 생성에서 자동으로 반영됩니다. - 1번 카드: /label 20260129_193438-01 GOOD 이유(선택)\n- 2번 카드: /label 20260129_193438-02 BAD 이유(선택)\n- 3번 카드: /label 20260129_193438-03 MIXED 이유(선택)\n- 4번 카드: /label 20260129_193438-04 GOOD 이유(선택)\n\n간단축약: 가장 최근 생성 카드라면 /label 1 GOOD. 처럼 1~4로도 가능합니다. ## 🔎 Evidence (근거) 요약\n- MarketSnapshot: ✅ 2026-01-29T19:30:21. 008592 / source=yahoo_v7(+yfinance_fallback) / symbols=48개\n- NewsTop3 themes: (0) - 수집 실패 또는 필터링 결과 없음 (Vault fallback도 비어있음)\n- Regime analogs: (0) - 시그널 부족\n- v34 status: ✅ candidates=5 / 후보 있음 → 창발 카드에 후보를 끼워 넣어야 함 / 마지막 v34 파일이 77h 전(오늘 최신 아님 가능)\n- Outcome feedback: ✅ recent=20 (아이디어 '성과' 학습 신호).",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

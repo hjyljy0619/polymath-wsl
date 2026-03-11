@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "e0fafdf8",
+  "created_at": "2026-01-24T18:03:12.546187",
+  "input": {
+    "user_message": "근데 지금 코스피가 왜 949.59야? 이 내용 어디서 가져온거야? 2026년1월23일자로 코스피가 얼마인지는 알아?",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "네, 알겠습니다. 코스피 정보를 '949'(으)로 수정하여 기억하겠습니다.",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

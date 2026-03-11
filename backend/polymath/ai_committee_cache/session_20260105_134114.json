@@ -1,0 +1,166 @@
+{
+  "session_id": "session_20260105_134114",
+  "session_date": "2026-01-05 13:41",
+  "round1_proposals": [
+    {
+      "role": "alpha_strategist",
+      "proposals": [
+        {
+          "changes": {
+            "min_score_risk_on": 70
+          },
+          "rationale": "V4 Gen (Seed 1767588289)",
+          "expected_effects": {},
+          "target_kpi": "score",
+          "risks": [],
+          "tests": [],
+          "criticisms": [],
+          "revision_history": [],
+          "original_proposer": "alpha_strategist"
+        }
+      ],
+      "confidence": 0.6071960240511328,
+      "seed_used": 1767588289
+    },
+    {
+      "role": "risk_manager",
+      "proposals": [
+        {
+          "changes": {
+            "target_vol_risk_on": 0.16
+          },
+          "rationale": "V4 Gen (Seed 1767589547)",
+          "expected_effects": {},
+          "target_kpi": "score",
+          "risks": [],
+          "tests": [],
+          "criticisms": [],
+          "revision_history": [],
+          "original_proposer": "risk_manager"
+        }
+      ],
+      "confidence": 0.9511202104865253,
+      "seed_used": 1767589547
+    },
+    {
+      "role": "regime_trader",
+      "proposals": [
+        {
+          "changes": {
+            "vix_panic_threshold": 47
+          },
+          "rationale": "V4 Gen (Seed 1767590339)",
+          "expected_effects": {},
+          "target_kpi": "score",
+          "risks": [],
+          "tests": [],
+          "criticisms": [],
+          "revision_history": [],
+          "original_proposer": "regime_trader"
+        }
+      ],
+      "confidence": 0.677802287171664,
+      "seed_used": 1767590339
+    },
+    {
+      "role": "execution_specialist",
+      "proposals": [
+        {
+          "changes": {
+            "time_stop_days": 25
+          },
+          "rationale": "V4 Gen (Seed 1767591240)",
+          "expected_effects": {},
+          "target_kpi": "score",
+          "risks": [],
+          "tests": [],
+          "criticisms": [],
+          "revision_history": [],
+          "original_proposer": "execution_specialist"
+        }
+      ],
+      "confidence": 0.6777926432275087,
+      "seed_used": 1767591240
+    },
+    {
+      "role": "fundamental_analyst",
+      "proposals": [],
+      "confidence": 0.7840608111691061,
+      "seed_used": 1767592611
+    },
+    {
+      "role": "crisis_manager",
+      "proposals": [],
+      "confidence": 1.0,
+      "seed_used": 1767594067
+    }
+  ],
+  "final_proposals": [
+    {
+      "role": "risk_manager",
+      "item": {
+        "changes": {
+          "target_vol_risk_on": 0.16
+        },
+        "rationale": "V4 Gen (Seed 1767589547)",
+        "expected_effects": {},
+        "target_kpi": "score",
+        "risks": [],
+        "tests": [],
+        "criticisms": [],
+        "revision_history": [],
+        "original_proposer": "risk_manager"
+      },
+      "changes": {
+        "target_vol_risk_on": 0.17
+      },
+      "kpi": "score",
+      "score": 95.11202104865252
+    },
+    {
+      "role": "regime_trader",
+      "item": {
+        "changes": {
+          "vix_panic_threshold": 47
+        },
+        "rationale": "V4 Gen (Seed 1767590339)",
+        "expected_effects": {},
+        "target_kpi": "score",
+        "risks": [],
+        "tests": [],
+        "criticisms": [],
+        "revision_history": [],
+        "original_proposer": "regime_trader"
+      },
+      "changes": {
+        "vix_panic_threshold": 48
+      },
+      "kpi": "score",
+      "score": 67.78022871716641
+    },
+    {
+      "role": "execution_specialist",
+      "item": {
+        "changes": {
+          "time_stop_days": 25
+        },
+        "rationale": "V4 Gen (Seed 1767591240)",
+        "expected_effects": {},
+        "target_kpi": "score",
+        "risks": [],
+        "tests": [],
+        "criticisms": [],
+        "revision_history": [],
+        "original_proposer": "execution_specialist"
+      },
+      "changes": {
+        "time_stop_days": 25
+      },
+      "kpi": "score",
+      "score": 67.77926432275086
+    }
+  ],
+  "rejected_proposals": [],
+  "total_proposals": 4,
+  "debate_log": []
+}

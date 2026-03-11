@@ -1,0 +1,338 @@
+{
+    "immutable_safety": {
+        "_note": "DO NOT MODIFY - Enforced by immutable_safety.py, not configurable",
+        "max_leverage": 1.0,
+        "max_single_position": 0.25,
+        "max_sector_exposure": 0.4,
+        "daily_loss_limit": -0.05,
+        "weekly_loss_limit": -0.1,
+        "max_mdd_allowed": 0.2,
+        "min_slippage_bps": 10,
+        "min_fee_bps": 15
+    },
+    "uncertainty_cut": 0.15,
+    "min_efficiency": {
+        "RISK_ON": 0.4,
+        "RISK_OFF": 0.7,
+        "default": 0.5
+    },
+    "scoring_weights": {
+        "trend": 3.0,
+        "quality_return": 3.5,
+        "downside_risk": 2.5
+    },
+    "regime_rules": {
+        "RISK_ON": {
+            "max_exposure": 1.0,
+            "min_score": 60,
+            "max_stocks": 7
+        },
+        "CAUTION": {
+            "max_exposure": 0.7,
+            "min_score": 70,
+            "max_stocks": 5
+        },
+        "RISK_OFF": {
+            "max_exposure": 0.5,
+            "min_score": 80,
+            "max_stocks": 4
+        },
+        "CRISIS": {
+            "max_exposure": 1.0,
+            "min_score": 95,
+            "max_stocks": 0
+        }
+    },
+    "pm_settings": {
+        "target_vol": {
+            "RISK_ON": 0.2,
+            "CAUTION": 0.15,
+            "RISK_OFF": 0.1,
+            "CRISIS": 0.05
+        },
+        "downside_corr_threshold": 0.8
+    },
+    "weights": {
+        "short": 0.2,
+        "mid": 0.5,
+        "long": 0.3
+    },
+    "tech_bonus": {
+        "rsi_overheat": 75,
+        "rsi_oversold": 30,
+        "ma_support_buffer": 0.03
+    },
+    "filter_thresholds": {
+        "atr_penalty_threshold": 0.5,
+        "atr_penalty_points": -10,
+        "gap_hard_drop_threshold": 0.08,
+        "rs_gate_min_ret_bear": 0.0,
+        "time_stop_days": 20
+    },
+    "asymmetry_thresholds": {
+        "penalty_severe": 0.8,
+        "penalty_mild": 1.0,
+        "bonus": 1.5
+    },
+    "mdd_duration_thresholds": {
+        "warning_days": 60,
+        "max_penalty": 25
+    },
+    "ten_filter_system": {
+        "tsmom": {
+            "min_ret_60d": 0.0,
+            "min_ret_120d": 0.0,
+            "min_ret_252d": -0.1,
+            "enabled": true
+        },
+        "quality": {
+            "min_roe": 0.05,
+            "max_debt_equity": 100,
+            "enabled": true
+        },
+        "value_caps": {
+            "max_per": 50,
+            "max_pbr": 6,
+            "enabled": true
+        },
+        "earnings_momentum": {
+            "threshold": 0.2,
+            "enabled": true
+        },
+        "crash_alert": {
+            "short_term_drop": -0.05,
+            "mid_term_gain": 0.05,
+            "enabled": true
+        },
+        "volume_confirmation": {
+            "accumulation_ratio": 1.5,
+            "distribution_ratio": 0.7,
+            "enabled": true
+        },
+        "high_52w": {
+            "far_threshold": -0.2,
+            "near_threshold": -0.05,
+            "enabled": true
+        },
+        "sector_rs": {
+            "weak_threshold": -0.05,
+            "strong_threshold": 0.05,
+            "enabled": true
+        },
+        "vix_regime": {
+            "threshold": 25,
+            "max_exposure": 0.3,
+            "enabled": true
+        },
+        "sortino": {
+            "use_downside_dev": true,
+            "enabled": true
+        }
+    },
+    "pro_features": {
+        "event_calendar": {
+            "days_ahead": 5,
+            "high_risk_days": 2,
+            "high_risk_penalty": 30,
+            "normal_penalty": 15,
+            "enabled": true
+        },
+        "edge_calculation": {
+            "fee_bps": 20,
+            "min_edge_pct": 0.01,
+            "negative_edge_penalty": 20,
+            "low_edge_penalty": 10,
+            "enabled": true
+        },
+        "risk_sizing": {
+            "cvar_weight": 0.4,
+            "atr_weight": 0.35,
+            "downside_beta_weight": 0.25,
+            "max_weight": 0.25,
+            "enabled": true
+        },
+        "score_calibration": {
+            "normalize_to_100": true,
+            "use_sigmoid_penalty": true,
+            "enabled": true
+        },
+        "data_quality_logging": {
+            "log_failures": true,
+            "print_disabled": true,
+            "enabled": true
+        }
+    },
+    "v36_adaptive": {
+        "adaptive_vol_cap": {
+            "base_cap": 0.4,
+            "relaxed_cap": 0.55,
+            "vix_threshold": 18,
+            "enabled": true
+        },
+        "momentum_decay_exit": {
+            "mom_20d_threshold": -0.02,
+            "weight_reduction": 0.5,
+            "enabled": true
+        },
+        "dynamic_satellite": {
+            "min_pct": 0.0,
+            "normal_pct": 0.2,
+            "max_pct": 0.35,
+            "enabled": true
+        },
+        "sector_leadership": {
+            "base_limit": 0.4,
+            "leader_limit": 0.55,
+            "enabled": true
+        }
+    },
+    "v37_defense_bucket": {
+        "defense_ratios": {
+            "RISK_ON": {
+                "stocks": 0.8,
+                "defense": 0.2
+            },
+            "CAUTION": {
+                "stocks": 0.4,
+                "defense": 0.6
+            },
+            "RISK_OFF": {
+                "stocks": 0.2,
+                "defense": 0.8
+            },
+            "CRISIS": {
+                "stocks": 0.0,
+                "defense": 1.0
+            }
+        },
+        "safe_haven_diversification": {
+            "cash_min_pct": 0.5,
+            "cash_max_pct": 0.7,
+            "cash_default_pct": 0.6,
+            "trend_assets_max": 2,
+            "enabled": true
+        },
+        "crisis_alpha_thresholds": {
+            "win_rate_min": 0.6,
+            "alpha_min": 0.001,
+            "use_penalty_instead_of_filter": true
+        },
+        "progress_rate_penalty": {
+            "bear_low_threshold": 0.5,
+            "bear_low_penalty": 15,
+            "bear_negative_penalty": 25,
+            "enabled": true
+        },
+        "entry_confirmation": {
+            "consecutive_days": 2,
+            "regime_transition_buffer": true,
+            "enabled": true
+        }
+    },
+    "regime_targets": {
+        "RISK_ON": {
+            "min_20d_ret": 0.02,
+            "min_progress_rate": 1.0
+        },
+        "CAUTION": {
+            "min_20d_ret": 0.01,
+            "min_progress_rate": 0.8
+        },
+        "RISK_OFF": {
+            "min_20d_ret": 0.005,
+            "min_progress_rate": 0.5
+        },
+        "CRISIS": {
+            "min_20d_ret": 0.0,
+            "min_progress_rate": 0.0
+        }
+    },
+    "uncertainty_penalty": 50,
+    "regime_penalty": 30,
+    "min_score": 50,
+    "tunable_params": {
+        "time_stop_days": {
+            "min": 10,
+            "max": 30,
+            "step": 5,
+            "current": 20
+        },
+        "min_score_risk_on": {
+            "min": 50,
+            "max": 70,
+            "step": 5,
+            "current": 60
+        },
+        "min_score_risk_off": {
+            "min": 70,
+            "max": 90,
+            "step": 5,
+            "current": 85
+        },
+        "min_score_crisis": {
+            "min": 85,
+            "max": 100,
+            "step": 5,
+            "current": 95
+        },
+        "vix_fear_threshold": {
+            "min": 30,
+            "max": 40,
+            "step": 2,
+            "current": 35
+        },
+        "vix_panic_threshold": {
+            "min": 40,
+            "max": 50,
+            "step": 2,
+            "current": 45
+        },
+        "crisis_alpha_min_winrate": {
+            "min": 0.45,
+            "max": 0.6,
+            "step": 0.05,
+            "current": 0.55
+        },
+        "mom_decay_threshold": {
+            "min": -0.05,
+            "max": 0.0,
+            "step": 0.01,
+            "current": 0.0
+        },
+        "progress_rate_min": {
+            "min": 0.3,
+            "max": 0.8,
+            "step": 0.1,
+            "current": 0.5
+        },
+        "target_vol_risk_on": {
+            "min": 0.15,
+            "max": 0.25,
+            "step": 0.02,
+            "current": 0.2
+        },
+        "target_vol_risk_off": {
+            "min": 0.05,
+            "max": 0.15,
+            "step": 0.02,
+            "current": 0.1
+        },
+        "mdd_penalty_threshold": {
+            "min": 0.08,
+            "max": 0.15,
+            "step": 0.01,
+            "current": 0.1
+        }
+    },
+    "evolution_settings": {
+        "enabled": true,
+        "change_budget_monthly": 2,
+        "min_improvement_pct": 5.0,
+        "cooldown_days": 7,
+        "train_years": 3,
+        "test_months": 6,
+        "min_windows_pass": 4,
+        "auto_rollback_threshold": -5.0,
+        "last_evolution": "2025-12-30T09:21:40.713635"
+    }
+}

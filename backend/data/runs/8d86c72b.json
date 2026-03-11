@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "8d86c72b",
+  "created_at": "2026-01-28T12:55:44.812563",
+  "input": {
+    "user_message": "난 지금 만나서 반갑다고 인사하는건데 넌 왜 갈때 인사를 하지?",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "물론이지. 안녕히 계세요요!",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

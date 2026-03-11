@@ -1,0 +1,85 @@
+{
+  "history": [
+    {
+      "date": "2026-01-21",
+      "ticker": "319400.KQ",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 42400.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "437730.KQ",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 70100.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "058610.KQ",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 110000.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "166090.KQ",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 52100.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "006800.KS",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 29650.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "160190.KQ",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 74600.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "WDC",
+      "regime": "CAUTION",
+      "news_score": 0.9526,
+      "news_score_raw": 3.00915692143387,
+      "price_entry": 222.97000122070312,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-21",
+      "ticker": "272210.KS",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 88200.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    }
+  ],
+  "learned_weights": {}
+}

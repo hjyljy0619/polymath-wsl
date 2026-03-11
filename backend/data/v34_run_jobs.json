@@ -1,0 +1,466 @@
+{
+  "updated_at": "2026-03-10T19:42:30",
+  "jobs": [
+    {
+      "job_id": "v34_manual_1772772931087",
+      "status": "completed",
+      "slot": "manual",
+      "created_at": "2026-03-06T13:55:31",
+      "started_at": "2026-03-06T13:55:31",
+      "finished_at": "2026-03-06T14:01:36",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath/screen_output/SuperScreener_v34_ProAI_20260306_1355.xlsx",
+        "run_id": "20260306_140136",
+        "candidates_count": 29
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260306_1355.xlsx",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/polymath/screen_output/SuperScreener_v34_ProAI_20260306_1355.xlsx",
+          "mtime": "2026-03-06T14:01:36"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260306_1401.json",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/polymath/screen_output/AI_DeepDive_20260306_1401.json",
+          "mtime": "2026-03-06T14:01:36"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260306_1401.html",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/polymath/screen_output/AI_DeepDive_20260306_1401.html",
+          "mtime": "2026-03-06T14:01:36"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260306_1401.xlsx",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/polymath/screen_output/AI_DeepDive_20260306_1401.xlsx",
+          "mtime": "2026-03-06T14:01:36"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/models/automl_rankers/latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/models/automl_rankers/reports/20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "/home/hjyljy0619/polymath_wsl/backend/outputs/e2e/e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_manual_1772772479859",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-03-06T13:47:59",
+      "started_at": "2026-03-06T13:47:59",
+      "finished_at": "2026-03-06T13:53:59",
+      "error": "No module named 'openpyxl'"
+    },
+    {
+      "job_id": "v34_manual_1772772226419",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-03-06T13:43:46",
+      "started_at": "2026-03-06T13:43:46",
+      "finished_at": "2026-03-06T13:46:24",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    },
+    {
+      "job_id": "v34_manual_1772772150655",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-03-06T13:42:30",
+      "started_at": "2026-03-06T13:42:30",
+      "finished_at": "2026-03-06T13:43:46",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    },
+    {
+      "job_id": "v34_manual_1772772118572",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-03-06T13:41:58",
+      "started_at": "2026-03-06T13:41:58",
+      "finished_at": "2026-03-06T13:42:30",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    },
+    {
+      "job_id": "v34_manual_1772172639645",
+      "status": "completed",
+      "slot": "manual",
+      "created_at": "2026-02-27T15:10:39",
+      "started_at": "2026-02-27T15:10:39",
+      "finished_at": "2026-02-27T15:16:54",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath/screen_output/SuperScreener_v34_ProAI_20260227_1510.xlsx",
+        "run_id": "20260227_151635",
+        "candidates_count": 29
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260227_1510.xlsx",
+          "path": "/mnt/c/polymath/backend/polymath/screen_output/SuperScreener_v34_ProAI_20260227_1510.xlsx",
+          "mtime": "2026-02-27T15:16:35"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260227_1516.json",
+          "path": "/mnt/c/polymath/backend/polymath/screen_output/AI_DeepDive_20260227_1516.json",
+          "mtime": "2026-02-27T15:16:35"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260227_1516.html",
+          "path": "/mnt/c/polymath/backend/polymath/screen_output/AI_DeepDive_20260227_1516.html",
+          "mtime": "2026-02-27T15:16:35"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260227_1516.xlsx",
+          "path": "/mnt/c/polymath/backend/polymath/screen_output/AI_DeepDive_20260227_1516.xlsx",
+          "mtime": "2026-02-27T15:16:35"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "/mnt/c/polymath/backend/models/automl_rankers/latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "/mnt/c/polymath/backend/models/automl_rankers/reports/20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "/mnt/c/polymath/backend/outputs/e2e/e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_manual_1772172079217",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-02-27T15:01:19",
+      "started_at": "2026-02-27T15:01:19",
+      "finished_at": "2026-02-27T15:09:41",
+      "error": "No module named 'openpyxl'"
+    },
+    {
+      "job_id": "v34_manual_1772171641604",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-02-27T14:54:01",
+      "started_at": "2026-02-27T14:54:01",
+      "finished_at": "2026-02-27T14:59:36",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    },
+    {
+      "job_id": "v34_pm_1772079881821",
+      "status": "completed",
+      "slot": "pm",
+      "created_at": "2026-02-26T13:24:41",
+      "started_at": "2026-02-26T13:24:41",
+      "finished_at": "2026-02-26T13:30:43",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath\\screen_output\\SuperScreener_v34_ProAI_20260226_1324.xlsx",
+        "run_id": "20260226_133042",
+        "candidates_count": 29
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260226_1324.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260226_1324.xlsx",
+          "mtime": "2026-02-26T13:30:42"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260226_1330.json",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260226_1330.json",
+          "mtime": "2026-02-26T13:30:42"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260226_1330.html",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260226_1330.html",
+          "mtime": "2026-02-26T13:30:42"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260226_1330.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260226_1330.xlsx",
+          "mtime": "2026-02-26T13:30:42"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\reports\\20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "C:\\Polymath\\backend\\outputs\\e2e\\e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_am_1771811199707",
+      "status": "completed",
+      "slot": "am",
+      "created_at": "2026-02-23T10:46:39",
+      "started_at": "2026-02-23T10:46:39",
+      "finished_at": "2026-02-23T10:52:19",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath\\screen_output\\SuperScreener_v34_ProAI_20260223_1046.xlsx",
+        "run_id": "20260223_105219",
+        "candidates_count": 29
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260223_1046.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260223_1046.xlsx",
+          "mtime": "2026-02-23T10:52:19"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260223_1052.json",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260223_1052.json",
+          "mtime": "2026-02-23T10:52:19"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260223_1052.html",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260223_1052.html",
+          "mtime": "2026-02-23T10:52:19"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260223_1052.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260223_1052.xlsx",
+          "mtime": "2026-02-23T10:52:19"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\reports\\20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "C:\\Polymath\\backend\\outputs\\e2e\\e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_manual_1771653403490",
+      "status": "completed",
+      "slot": "manual",
+      "created_at": "2026-02-21T14:56:43",
+      "started_at": "2026-02-21T14:56:43",
+      "finished_at": "2026-02-21T15:02:03",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath\\screen_output\\SuperScreener_v34_ProAI_20260221_1456.xlsx",
+        "run_id": "20260221_150202",
+        "candidates_count": 29
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260221_1456.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260221_1456.xlsx",
+          "mtime": "2026-02-21T15:02:02"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260221_1502.json",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260221_1502.json",
+          "mtime": "2026-02-21T15:02:02"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260221_1502.html",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260221_1502.html",
+          "mtime": "2026-02-21T15:02:02"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260221_1502.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260221_1502.xlsx",
+          "mtime": "2026-02-21T15:02:02"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\reports\\20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "C:\\Polymath\\backend\\outputs\\e2e\\e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_manual_1771653048731",
+      "status": "completed",
+      "slot": "manual",
+      "created_at": "2026-02-21T14:50:48",
+      "started_at": "2026-02-21T14:50:48",
+      "finished_at": "2026-02-21T14:56:04",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath\\screen_output\\SuperScreener_v34_ProAI_20260221_1450.xlsx",
+        "run_id": "20260221_145604",
+        "candidates_count": 14
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260221_1450.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260221_1450.xlsx",
+          "mtime": "2026-02-21T14:56:04"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260221_1450.json",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260221_1450.json",
+          "mtime": "2026-02-21T14:50:13"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260221_1450.html",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260221_1450.html",
+          "mtime": "2026-02-21T14:50:13"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260221_1450.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260221_1450.xlsx",
+          "mtime": "2026-02-21T14:50:13"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\reports\\20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "C:\\Polymath\\backend\\outputs\\e2e\\e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_manual_1771652457228",
+      "status": "completed",
+      "slot": "manual",
+      "created_at": "2026-02-21T14:40:57",
+      "started_at": "2026-02-21T14:40:57",
+      "finished_at": "2026-02-21T14:46:11",
+      "run_ok": true,
+      "ingest": {
+        "ok": true,
+        "path": "polymath\\screen_output\\SuperScreener_v34_ProAI_20260221_1441.xlsx",
+        "run_id": "20260221_144611",
+        "candidates_count": 14
+      },
+      "latest_results": {
+        "v34_xlsx": {
+          "name": "SuperScreener_v34_ProAI_20260221_1441.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260221_1441.xlsx",
+          "mtime": "2026-02-21T14:46:11"
+        },
+        "deepdive_json": {
+          "name": "AI_DeepDive_20260203_1043.json",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260203_1043.json",
+          "mtime": "2026-02-03T10:43:28"
+        },
+        "deepdive_html": {
+          "name": "AI_DeepDive_20260203_1043.html",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260203_1043.html",
+          "mtime": "2026-02-03T10:43:28"
+        },
+        "deepdive_xlsx": {
+          "name": "AI_DeepDive_20260203_1043.xlsx",
+          "path": "C:\\Polymath\\backend\\polymath\\screen_output\\AI_DeepDive_20260203_1043.xlsx",
+          "mtime": "2026-02-03T10:43:28"
+        },
+        "automl_latest": {
+          "name": "latest_report.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\latest_report.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "automl_archived": {
+          "name": "20260220_174002_592054_pycaret_both.json",
+          "path": "C:\\Polymath\\backend\\models\\automl_rankers\\reports\\20260220_174002_592054_pycaret_both.json",
+          "mtime": "2026-02-20T17:40:02"
+        },
+        "e2e_report": {
+          "name": "e2e_report_20260220_183634.md",
+          "path": "C:\\Polymath\\backend\\outputs\\e2e\\e2e_report_20260220_183634.md",
+          "mtime": "2026-02-20T18:36:34"
+        }
+      }
+    },
+    {
+      "job_id": "v34_manual_1771652090653",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-02-21T14:34:50",
+      "started_at": "2026-02-21T14:34:50",
+      "finished_at": "2026-02-21T14:40:14",
+      "error": "No module named 'openpyxl'"
+    },
+    {
+      "job_id": "v34_pm_1771651732356",
+      "status": "failed",
+      "slot": "pm",
+      "created_at": "2026-02-21T14:28:52",
+      "started_at": "2026-02-21T14:28:52",
+      "finished_at": "2026-02-21T14:34:39",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    },
+    {
+      "job_id": "v34_manual_1771644284220",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-02-21T12:24:44",
+      "started_at": "2026-02-21T12:24:44",
+      "finished_at": "2026-02-21T12:28:34",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    },
+    {
+      "job_id": "v34_manual_1771644123697",
+      "status": "failed",
+      "slot": "manual",
+      "created_at": "2026-02-21T12:22:03",
+      "started_at": "2026-02-21T12:22:03",
+      "finished_at": "2026-02-21T12:24:15",
+      "interrupted": true,
+      "error": "interrupted: backend restarted before completion"
+    }
+  ]
+}

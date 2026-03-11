@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "2d1fe188",
+  "created_at": "2026-02-03T17:53:31.082660",
+  "input": {
+    "user_message": "안녕",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "안녕하세요,한정윤님. 지금은 처음으로 만나서 처음부터 시작하는 것like 해요. 제가 도와드릴 수 있는 gì에 대해 물어보세요!",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

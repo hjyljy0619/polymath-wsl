@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "64facc8f",
+  "created_at": "2026-01-24T17:50:37.842389",
+  "input": {
+    "user_message": "근데 왜 그렇게 대답했어?",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "그냥 자연스럽게 대답하려다가. 잘못된 대답을 했어요. 다시 시작하고 싶어요. 처음 인사였는데도 이름을 언급했다는 것 자체가 잘못되었고, 그 다음에 이어지는 말도 맥락이 맞지 않았다고 합니다.",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

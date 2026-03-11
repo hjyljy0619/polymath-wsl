@@ -1,0 +1,68 @@
+{
+  "trades": [
+    {
+      "timestamp": "2025-12-31T09:47:07.615749",
+      "ticker": "AAPL",
+      "side": "BUY",
+      "signal_price": 180.0,
+      "fill_price": 180.15,
+      "shares": 100,
+      "trade_value": 18015.0,
+      "slippage_bps": 8.33,
+      "fee_amount": 1.0,
+      "fee_bps": 0.56,
+      "total_cost_bps": 8.89,
+      "strategy_id": "default",
+      "signal_time": "2025-12-31T09:47:07.615749",
+      "fill_time": "2025-12-31T09:47:07.615749"
+    },
+    {
+      "timestamp": "2025-12-31T09:47:07.638253",
+      "ticker": "MSFT",
+      "side": "SELL",
+      "signal_price": 400.0,
+      "fill_price": 399.5,
+      "shares": 50,
+      "trade_value": 19975.0,
+      "slippage_bps": 12.5,
+      "fee_amount": 0.5,
+      "fee_bps": 0.25,
+      "total_cost_bps": 12.75,
+      "strategy_id": "default",
+      "signal_time": "2025-12-31T09:47:07.638253",
+      "fill_time": "2025-12-31T09:47:07.638253"
+    },
+    {
+      "timestamp": "2025-12-31T17:55:02.489223",
+      "ticker": "AAPL",
+      "side": "BUY",
+      "signal_price": 180.0,
+      "fill_price": 180.15,
+      "shares": 100,
+      "trade_value": 18015.0,
+      "slippage_bps": 8.33,
+      "fee_amount": 1.0,
+      "fee_bps": 0.56,
+      "total_cost_bps": 8.89,
+      "strategy_id": "default",
+      "signal_time": "2025-12-31T17:55:02.489223",
+      "fill_time": "2025-12-31T17:55:02.489223"
+    },
+    {
+      "timestamp": "2025-12-31T17:55:02.542588",
+      "ticker": "MSFT",
+      "side": "SELL",
+      "signal_price": 400.0,
+      "fill_price": 399.5,
+      "shares": 50,
+      "trade_value": 19975.0,
+      "slippage_bps": 12.5,
+      "fee_amount": 0.5,
+      "fee_bps": 0.25,
+      "total_cost_bps": 12.75,
+      "strategy_id": "default",
+      "signal_time": "2025-12-31T17:55:02.542588",
+      "fill_time": "2025-12-31T17:55:02.542588"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "api_snapshot_regression.v1",
+  "captured_at_utc": "2026-02-21T04:03:38+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "health": {
+    "ok": true,
+    "v35_enabled": true
+  },
+  "results_latest": {
+    "ok": true,
+    "available_kinds": [
+      "automl_archived",
+      "automl_latest",
+      "deepdive_html",
+      "deepdive_json",
+      "deepdive_xlsx",
+      "e2e_report",
+      "v34_xlsx"
+    ],
+    "names": {
+      "automl_archived": "20260220_174002_592054_pycaret_both.json",
+      "automl_latest": "latest_report.json",
+      "deepdive_html": "AI_DeepDive_20260203_1043.html",
+      "deepdive_json": "AI_DeepDive_20260203_1043.json",
+      "deepdive_xlsx": "AI_DeepDive_20260203_1043.xlsx",
+      "e2e_report": "e2e_report_20260220_183634.md",
+      "v34_xlsx": "SuperScreener_v34_ProAI_20260203_1037.xlsx"
+    }
+  },
+  "v34_run_latest": {
+    "ok": true,
+    "job_count": 2,
+    "status_counts": {
+      "failed": 2
+    },
+    "latest": {
+      "status": "failed",
+      "slot": "manual",
+      "run_ok": null,
+      "interrupted": true,
+      "has_error": true,
+      "has_ingest": false,
+      "latest_results_kinds": []
+    }
+  }
+}

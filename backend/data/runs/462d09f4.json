@@ -1,0 +1,44 @@
+{
+  "id": "462d09f4",
+  "timestamp": "2026-01-21 08:59:00",
+  "message": "안녕",
+  "answer": "하루가 좋은 하루가 되길 바랍니다. 무엇을 이야기해보고 싶으신가요?",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

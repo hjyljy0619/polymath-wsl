@@ -1,0 +1,44 @@
+{
+  "id": "fa298aa0",
+  "timestamp": "2026-01-16 19:10:52",
+  "message": "내가 어떤 음식을 좋아한다고",
+  "answer": "한정윤님이시군요! 기억하고 있어요. 딸기와 생크림을 좋아하시는군요!",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "snapshot_id": "market_20260206_171247",
+  "captured_at": "2026-02-06T17:12:40.512519",
+  "markets": [
+    "KR",
+    "US"
+  ],
+  "symbols": [
+    "^KS11",
+    "^KQ11",
+    "USDKRW=X",
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^RUT",
+    "^VIX",
+    "SPY",
+    "QQQ",
+    "IWM",
+    "SOXX",
+    "ARKK",
+    "TLT",
+    "IEF",
+    "HYG",
+    "LQD",
+    "GC=F",
+    "SI=F",
+    "CL=F",
+    "DX-Y.NYB"
+  ],
+  "sources": [
+    {
+      "kind": "yfinance",
+      "note": "Real-time API capture"
+    }
+  ],
+  "quotes": {
+    "^KS11": {
+      "last": 5089.14
+    },
+    "^KQ11": {
+      "last": 1080.77
+    },
+    "USDKRW=X": {
+      "last": 1468.94
+    },
+    "^GSPC": {
+      "last": 6798.4
+    },
+    "^IXIC": {
+      "last": 22540.59
+    },
+    "^DJI": {
+      "last": 48908.72
+    },
+    "^RUT": {
+      "last": 2577.65
+    },
+    "^VIX": {
+      "last": 21.77
+    },
+    "SPY": {
+      "last": 677.62
+    },
+    "QQQ": {
+      "last": 597.03
+    },
+    "IWM": {
+      "last": 255.83
+    },
+    "SOXX": {
+      "last": 330.83
+    },
+    "ARKK": {
+      "last": 66.33
+    },
+    "TLT": {
+      "last": 87.48
+    },
+    "IEF": {
+      "last": 96.07
+    },
+    "HYG": {
+      "last": 80.53
+    },
+    "LQD": {
+      "last": 110.5
+    },
+    "GC=F": {
+      "last": 4853.9
+    },
+    "SI=F": {
+      "last": 71.46
+    },
+    "CL=F": {
+      "last": 64.02
+    },
+    "DX-Y.NYB": {
+      "last": 97.85
+    }
+  },
+  "v34": null,
+  "data": {
+    "KR": {
+      "INDICES": {
+        "KOSPI": 5089.14,
+        "KOSDAQ": 1080.77
+      },
+      "EXCHANGE_RATES": {
+        "USD/KRW": 1468.94
+      }
+    },
+    "US": {
+      "INDICES": {
+        "S&P 500": 6798.4,
+        "NASDAQ": 22540.59,
+        "DOW": 48908.72,
+        "RUSSELL 2000": 2577.65,
+        "VIX": 21.77
+      },
+      "ETFS": {
+        "SPY": 677.62,
+        "QQQ": 597.03,
+        "IWM": 255.83,
+        "SOXX": 330.83,
+        "ARKK": 66.33
+      },
+      "BONDS": {
+        "TLT": 87.48,
+        "IEF": 96.07,
+        "HYG": 80.53,
+        "LQD": 110.5
+      },
+      "COMMODITIES": {
+        "GOLD": 4853.9,
+        "SILVER": 71.46,
+        "OIL": 64.02
+      },
+      "FX": {
+        "DXY": 97.85
+      }
+    }
+  },
+  "created_at": "2026-02-06T17:12:47.168015"
+}

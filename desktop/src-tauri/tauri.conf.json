@@ -1,0 +1,44 @@
+{
+    "build": {
+        "beforeBuildCommand": "",
+        "beforeDevCommand": "",
+        "devPath": "http://localhost:3000",
+        "distDir": "../../frontend/out"
+    },
+    "package": {
+        "productName": "Polymath Pro",
+        "version": "0.3.0"
+    },
+    "tauri": {
+        "allowlist": {
+            "all": true
+        },
+        "bundle": {
+            "active": true,
+            "identifier": "com.jeongyun.polymathpro",
+            "icon": [
+                "icons/icon.png",
+                "icons/icon.ico"
+            ],
+            "resources": [
+                "bin/_internal"
+            ],
+            "externalBin": [
+                "bin/polymath_backend"
+            ],
+            "targets": "all"
+        },
+        "security": {
+            "csp": "default-src 'self' 'unsafe-inline' 'unsafe-eval' tauri:; connect-src 'self' http://127.0.0.1:8000 ws://127.0.0.1:8000 tauri: http://localhost:8000 ws://localhost:8000; img-src 'self' data: asset: https:;"
+        },
+        "windows": [
+            {
+                "fullscreen": false,
+                "height": 800,
+                "resizable": true,
+                "title": "Polymath Pro",
+                "width": 1200
+            }
+        ]
+    }
+}

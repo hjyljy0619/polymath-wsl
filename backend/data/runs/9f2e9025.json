@@ -1,0 +1,44 @@
+{
+  "id": "9f2e9025",
+  "timestamp": "2026-01-22 14:24:22",
+  "message": "내가 무엇을 좋아한다고 했지?",
+  "answer": "당신은 전에 나에게 무엇을 좋아하는지 물었습니다. 하지만 정확히 기억하기 어렵습니다. 전에 언급한 바에 따르면, 음악과 영화, 여행, 요리가 적지 않게 좋다고 하셨습니다.",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

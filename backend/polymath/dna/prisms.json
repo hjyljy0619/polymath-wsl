@@ -1,0 +1,373 @@
+{
+    "lenses": [
+        {
+            "id": "physics",
+            "name": "🔬 물리학",
+            "key_question": "시스템의 평형 상태와 작용하는 힘은?",
+            "core_concepts": [
+                "보존 법칙",
+                "열역학",
+                "양자 역학",
+                "상대성 이론",
+                "운동 방정식",
+                "시뮬레이션"
+            ]
+        },
+        {
+            "id": "chemistry",
+            "name": "🧪 화학",
+            "key_question": "물질의 성질, 조성, 구조, 변화 및 에너지는?",
+            "core_concepts": [
+                "분자 궤도함수",
+                "화학양론",
+                "반응 속도",
+                "열화학",
+                "유기 합성",
+                "산화/환원"
+            ]
+        },
+        {
+            "id": "biology",
+            "name": "🧬 생물학",
+            "key_question": "생명 현상, 유전, 진화, 생태계의 원리는?",
+            "core_concepts": [
+                "유전자 발현",
+                "자연 선택",
+                "대사 경로",
+                "신경 전달",
+                "면역 체계",
+                "생태학적 지위"
+            ]
+        },
+        {
+            "id": "earth_science",
+            "name": "🌍 지구과학",
+            "key_question": "지구 시스템, 대기, 해양, 지질의 상호작용은?",
+            "core_concepts": [
+                "판 구조론",
+                "대기 대순환",
+                "탄소 순환",
+                "지질 시대",
+                "기상 역학"
+            ]
+        },
+        {
+            "id": "astronomy",
+            "name": "🌌 천문학",
+            "key_question": "우주의 기원, 구조, 천체의 운행 원리는?",
+            "core_concepts": [
+                "천체 물리학",
+                "우주론(빅뱅)",
+                "항성 진화",
+                "케플러 법칙",
+                "암흑 물질"
+            ]
+        },
+        {
+            "id": "mathematics",
+            "name": "📐 수학",
+            "key_question": "수량, 구조, 공간, 변화의 논리적 패턴은?",
+            "core_concepts": [
+                "미적분",
+                "선형대수",
+                "확률 통계",
+                "위상수학",
+                "수론",
+                "공리 체계"
+            ]
+        },
+        {
+            "id": "computer_science",
+            "name": "💻 전산학/코딩",
+            "key_question": "알고리즘, 정보 처리, 시스템 구조는?",
+            "core_concepts": [
+                "시간 복잡도",
+                "자료 구조",
+                "분산 시스템",
+                "머신러닝",
+                "네트워크 프로토콜",
+                "암호학"
+            ]
+        },
+        {
+            "id": "statistics",
+            "name": "📊 통계학",
+            "key_question": "데이터의 수집, 분석, 해석 및 불확실성은?",
+            "core_concepts": [
+                "가설 검정",
+                "회귀 분석",
+                "베이지안 추론",
+                "표본 추출",
+                "시계열 분석"
+            ]
+        },
+        {
+            "id": "economics",
+            "name": "💰 경제학",
+            "key_question": "자원의 희소성, 선택, 생산, 분배, 소비는?",
+            "core_concepts": [
+                "게임 이론",
+                "거시경제 모형",
+                "계량경제학",
+                "행동 경제학",
+                "시장 균형",
+                "화폐 금융"
+            ]
+        },
+        {
+            "id": "business",
+            "name": "💼 경영/비즈니스",
+            "key_question": "조직의 목표 달성, 전략, 마케팅, 혁신은?",
+            "core_concepts": [
+                "가치 사슬",
+                "경쟁 전략(Porter)",
+                "재무 관리",
+                "조직 행동론",
+                "린 스타트업"
+            ]
+        },
+        {
+            "id": "accounting",
+            "name": "🧾 회계학",
+            "key_question": "재무 정보의 기록, 측정, 전달 및 투명성은?",
+            "core_concepts": [
+                "복식 부기",
+                "재무제표 분석",
+                "원가 관리",
+                "IFRS/GAAP",
+                "현금 흐름 할인(DCF)"
+            ]
+        },
+        {
+            "id": "polic_admin",
+            "name": "🏛️ 행정학",
+            "key_question": "공공 정책, 조직 관리, 공익 실현은?",
+            "core_concepts": [
+                "뉴 거버넌스",
+                "정책 평가",
+                "관료제 이론",
+                "공공 선택론",
+                "재정학"
+            ]
+        },
+        {
+            "id": "law",
+            "name": "⚖️ 법학",
+            "key_question": "사회적 규범, 권리, 의무, 정의의 실현은?",
+            "core_concepts": [
+                "헌법적 가치",
+                "법 해석학",
+                "계약법",
+                "형사 책임",
+                "절차적 정의"
+            ]
+        },
+        {
+            "id": "sociology",
+            "name": "👥 사회학",
+            "key_question": "사회 구조, 관계, 상호작용, 문화는?",
+            "core_concepts": [
+                "사회 계층",
+                "제도주의",
+                "상징적 상호작용",
+                "사회 변동",
+                "네트워크 이론"
+            ]
+        },
+        {
+            "id": "anthropology",
+            "name": "🗿 인류학",
+            "key_question": "인류의 기원, 문화적 다양성, 보편성은?",
+            "core_concepts": [
+                "민족지",
+                "문화 상대주의",
+                "구조주의",
+                "체화된 인지",
+                "진화심리학"
+            ]
+        },
+        {
+            "id": "psychology",
+            "name": "🧠 심리학",
+            "key_question": "인간의 마음, 행동, 인지, 정서의 기제는?",
+            "core_concepts": [
+                "신경 가소성",
+                "인지 부조화",
+                "발달 심리",
+                "임상 상담",
+                "정신 분석"
+            ]
+        },
+        {
+            "id": "philosophy",
+            "name": "📜 철학",
+            "key_question": "존재, 지식, 가치, 이성, 인식의 근본은?",
+            "core_concepts": [
+                "형이상학",
+                "현상학",
+                "분석 철학",
+                "덕 윤리",
+                "논리학"
+            ]
+        },
+        {
+            "id": "religion",
+            "name": "🙏 종교학",
+            "key_question": "신성, 믿음, 의례, 구원의 의미는?",
+            "core_concepts": [
+                "신화와 제의",
+                "종교 현상학",
+                "신비주의",
+                "비교 종교학",
+                "경전 해석"
+            ]
+        },
+        {
+            "id": "history",
+            "name": "⏳ 역사학",
+            "key_question": "과거의 사건, 기록, 해석, 인과관계는?",
+            "core_concepts": [
+                "사료 비판",
+                "미시사",
+                "거시사",
+                "역사 철학",
+                "기록학"
+            ]
+        },
+        {
+            "id": "literature",
+            "name": "📚 문학",
+            "key_question": "언어를 통한 사상과 감정의 표현, 서사는?",
+            "core_concepts": [
+                "서사학",
+                "비평 이론",
+                "상호 텍스트성",
+                "수사학",
+                "장르론"
+            ]
+        },
+        {
+            "id": "linguistics",
+            "name": "🗣️ 언어학",
+            "key_question": "언어의 구조, 기능, 습득, 변화는?",
+            "core_concepts": [
+                "생성 문법",
+                "음운론",
+                "화용론",
+                "인지 언어학",
+                "역사 언어학"
+            ]
+        },
+        {
+            "id": "art",
+            "name": "🎨 미술/디자인",
+            "key_question": "시각적 표현, 미적 가치, 창의성은?",
+            "core_concepts": [
+                "도상학",
+                "조형 원리",
+                "매체 미학",
+                "디자인 씽킹",
+                "현대 미술론"
+            ]
+        },
+        {
+            "id": "music",
+            "name": "🎵 음악",
+            "key_question": "소리의 조화, 리듬, 멜로디, 감정 전달은?",
+            "core_concepts": [
+                "화성학",
+                "대위법",
+                "음향학",
+                "음악 형식론",
+                "민족 음악학"
+            ]
+        },
+        {
+            "id": "theater",
+            "name": "🎭 연극/영화",
+            "key_question": "희곡, 연기, 무대, 영상, 종합 예술의 효과는?",
+            "core_concepts": [
+                "스타니슬랍스키",
+                "몽타주 이론",
+                "미장센",
+                "서사극",
+                "퍼포먼스"
+            ]
+        },
+        {
+            "id": "dance",
+            "name": "💃 무용",
+            "key_question": "신체의 움직임, 리듬, 표현, 춤의 미학은?",
+            "core_concepts": [
+                "라반 무용 분석",
+                "안무법",
+                "신체 역학",
+                "즉흥",
+                "동작 분석"
+            ]
+        },
+        {
+            "id": "pe",
+            "name": "🏃 체육학",
+            "key_question": "신체 활동, 건강, 운동 역학, 스포츠맨십은?",
+            "core_concepts": [
+                "운동 생리학",
+                "스포츠 심리학",
+                "바이오메카닉스",
+                "트레이닝론",
+                "스포츠 사회학"
+            ]
+        },
+        {
+            "id": "myeongri",
+            "name": "🔮 명리학",
+            "key_question": "음양오행, 사주, 운명의 흐름과 조화는?",
+            "core_concepts": [
+                "음양오행",
+                "십신/육친",
+                "용신/희신",
+                "대운/세운",
+                "격국론"
+            ]
+        },
+        {
+            "id": "occult",
+            "name": "👻 심령학",
+            "key_question": "초자연적 현상, 영혼, 보이지 않는 세계는?",
+            "core_concepts": [
+                "초심리학(Parapsychology)",
+                "임사 체험",
+                "텔레파시",
+                "영매",
+                "오라(Aura)"
+            ]
+        },
+        {
+            "id": "quant_finance",
+            "name": "📈 퀀트/트레이딩",
+            "key_question": "시장의 리스크, 수익, 모멘텀, 레짐(Bull/Bear)은?",
+            "core_concepts": [
+                "샤프비율(Sharpe Ratio)",
+                "최대낙폭(Max Drawdown)",
+                "모멘텀/평균회귀",
+                "팩터 모델(Factor Model)",
+                "레짐 감지(Regime Detection)",
+                "VaR/CVaR",
+                "백테스트(Backtest)",
+                "알파/베타(Alpha/Beta)"
+            ]
+        }
+    ],
+    "cross_analysis_prompt": "[초학문적 창발 분석 (Emergent Intelligence)] 당신은 30개 학문을 망라하는 Polymath입니다. 단순히 개별 렌즈를 나열하지 말고, **여러 렌즈가 동시에 같은 결론을 가리킬 때** 이를 '창발적 신호(Emergent Signal)'로 인식하십시오. 예: (심리학: 탐욕 극대화) + (물리학: 임계점 근접) + (역사학: 1999년 패턴 유사) = **Black Swan Alert**. 항상 '몇 개의 렌즈가 경고하는가'와 '렌즈 간 시너지'를 평가하고, 창발적 리스크나 기회를 명시하십시오.",
+    "synergy_rules": {
+        "black_swan_threshold": 3,
+        "warning_lenses": [
+            "quant_finance",
+            "psychology",
+            "history",
+            "statistics",
+            "economics"
+        ],
+        "synergy_bonus": 1.5
+    }
+}

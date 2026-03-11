@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "properties": {
+    "instruction": {
+      "type": "string"
+    },
+    "input": {
+      "type": "string"
+    },
+    "output": {
+      "type": "string"
+    },
+    "meta": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "instruction",
+    "output"
+  ]
+}

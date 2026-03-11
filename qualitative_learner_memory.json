@@ -1,0 +1,45 @@
+{
+  "history": [
+    {
+      "date": "2026-01-19",
+      "ticker": "090710.KQ",
+      "regime": "CAUTION",
+      "news_score": 0.5,
+      "news_score_raw": 0.0,
+      "price_entry": 12810.0,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-19",
+      "ticker": "MU",
+      "regime": "CAUTION",
+      "news_score": 0.4563,
+      "news_score_raw": -0.17543404216940506,
+      "price_entry": 362.75,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-19",
+      "ticker": "WDC",
+      "regime": "CAUTION",
+      "news_score": 0.9133,
+      "news_score_raw": 2.3539895481096678,
+      "price_entry": 221.50999450683594,
+      "price_exit_1w": null,
+      "return_1w": null
+    },
+    {
+      "date": "2026-01-19",
+      "ticker": "HII",
+      "regime": "CAUTION",
+      "news_score": 0.9526,
+      "news_score_raw": 3.4432230633973573,
+      "price_entry": 425.8999938964844,
+      "price_exit_1w": null,
+      "return_1w": null
+    }
+  ],
+  "learned_weights": {}
+}

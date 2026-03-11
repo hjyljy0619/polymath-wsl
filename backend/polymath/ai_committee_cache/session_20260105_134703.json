@@ -1,0 +1,78 @@
+{
+  "session_id": "session_20260105_134703",
+  "session_date": "2026-01-05 13:47",
+  "final_proposals": [
+    {
+      "role": "risk_manager",
+      "item": {
+        "changes": {
+          "mdd_penalty_threshold": 0.09000000000000001
+        },
+        "rationale": "V5 Gen (Seed 1767589845)",
+        "expected_effects": {},
+        "target_kpi": "score",
+        "risks": [],
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 100.0,
+        "status": "passed",
+        "original_proposer": "risk_manager"
+      },
+      "score": 100.0,
+      "changes": {
+        "mdd_penalty_threshold": 0.09
+      }
+    },
+    {
+      "role": "crisis_manager",
+      "item": {
+        "changes": {
+          "target_vol_risk_off": 0.08
+        },
+        "rationale": "V5 Gen (Seed 1767593718)",
+        "expected_effects": {},
+        "target_kpi": "score",
+        "risks": [],
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 100.0,
+        "status": "passed",
+        "original_proposer": "crisis_manager"
+      },
+      "score": 100.0,
+      "changes": {
+        "target_vol_risk_off": 0.09
+      }
+    },
+    {
+      "role": "alpha_strategist",
+      "item": {
+        "changes": {
+          "min_score_risk_on": 70
+        },
+        "rationale": "V5 Gen (Seed 1767588913)",
+        "expected_effects": {},
+        "target_kpi": "score",
+        "risks": [],
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 76.62679442266158,
+        "status": "passed",
+        "original_proposer": "alpha_strategist"
+      },
+      "score": 76.62679442266158,
+      "changes": {
+        "min_score_risk_on": 70
+      }
+    }
+  ],
+  "rejected_proposals": [],
+  "total_proposals": 5,
+  "debate_log": [
+    "Round 1: Generated 5 proposals"
+  ],
+  "round_stats": {
+    "gen": 5,
+    "final": 3
+  }
+}

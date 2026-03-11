@@ -1,0 +1,31 @@
+{
+  "current_state": {
+    "regime": "CAUTION",
+    "vix": 18.890000152587888,
+    "vix_percentile": 0.6522992227979274,
+    "realized_vol": 0.10418080669208701,
+    "trend_strength": 0.012707959006888658,
+    "trend_direction": "NEUTRAL",
+    "momentum_breadth": 0.5,
+    "credit_spread": 0.00818156334493757,
+    "dollar_trend": 0.0036509725270109316,
+    "rate_trend": 0.008307431012219757,
+    "sentiment_score": 0.515,
+    "timestamp": "2026-01-26T10:49:28.652286",
+    "data_quality": 1.0
+  },
+  "history": [
+    {
+      "timestamp": "2026-01-21T08:53:17.523365",
+      "regime": "CAUTION",
+      "vix": 20.09000015258789,
+      "sentiment": 0.5
+    },
+    {
+      "timestamp": "2026-01-26T10:49:28.652286",
+      "regime": "CAUTION",
+      "vix": 18.890000152587888,
+      "sentiment": 0.515
+    }
+  ]
+}

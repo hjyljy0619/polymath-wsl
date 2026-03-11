@@ -1,0 +1,135 @@
+{
+  "session_id": "session_20260105_133507",
+  "session_date": "2026-01-05 13:35",
+  "round1_proposals": [
+    {
+      "role": "alpha_strategist",
+      "proposals": [],
+      "confidence": 0.6371240067193014,
+      "warnings": [],
+      "seed_used": 1767588284
+    },
+    {
+      "role": "risk_manager",
+      "proposals": [
+        {
+          "changes": {
+            "target_vol_risk_on": 0.16
+          },
+          "rationale": "V3 Heuristic Generated (Seed 1767589390)",
+          "expected_effects": {
+            "mdd": "+"
+          },
+          "target_kpi": "mdd",
+          "risks": [],
+          "tests": []
+        },
+        {
+          "changes": {
+            "target_vol_risk_on": 0.18000000000000002,
+            "mdd_penalty_threshold": 0.08
+          },
+          "rationale": "V3 Heuristic Generated (Seed 1767589390)",
+          "expected_effects": {
+            "mdd": "+"
+          },
+          "target_kpi": "mdd",
+          "risks": [],
+          "tests": []
+        },
+        {
+          "changes": {
+            "mdd_penalty_threshold": 0.08
+          },
+          "rationale": "V3 Heuristic Generated (Seed 1767589390)",
+          "expected_effects": {
+            "mdd": "+"
+          },
+          "target_kpi": "mdd",
+          "risks": [],
+          "tests": []
+        }
+      ],
+      "confidence": 0.7818942769984628,
+      "warnings": [],
+      "seed_used": 1767589390
+    },
+    {
+      "role": "regime_trader",
+      "proposals": [
+        {
+          "changes": {
+            "vix_fear_threshold": 37
+          },
+          "rationale": "V3 Heuristic Generated (Seed 1767590529)",
+          "expected_effects": {
+            "stability": "+"
+          },
+          "target_kpi": "stability",
+          "risks": [],
+          "tests": []
+        }
+      ],
+      "confidence": 0.779330801406745,
+      "warnings": [],
+      "seed_used": 1767590529
+    },
+    {
+      "role": "execution_specialist",
+      "proposals": [],
+      "confidence": 0.6941653332220793,
+      "warnings": [],
+      "seed_used": 1767590728
+    },
+    {
+      "role": "fundamental_analyst",
+      "proposals": [],
+      "confidence": 0.7364590911688957,
+      "warnings": [],
+      "seed_used": 1767591970
+    },
+    {
+      "role": "crisis_manager",
+      "proposals": [],
+      "confidence": 1.0,
+      "warnings": [],
+      "seed_used": 1767593079
+    }
+  ],
+  "red_team_objections": [],
+  "final_proposals": [
+    {
+      "role": "risk_manager",
+      "changes": {
+        "target_vol_risk_on": 0.15
+      },
+      "kpi": "mdd",
+      "score": 83.18942769984628
+    },
+    {
+      "role": "risk_manager",
+      "changes": {
+        "target_vol_risk_on": 0.17,
+        "mdd_penalty_threshold": 0.08
+      },
+      "kpi": "mdd",
+      "score": 83.18942769984628
+    },
+    {
+      "role": "risk_manager",
+      "changes": {
+        "mdd_penalty_threshold": 0.08
+      },
+      "kpi": "mdd",
+      "score": 78.18942769984628
+    }
+  ],
+  "rejected_proposals": [],
+  "total_proposals_generated": 4,
+  "arbiter_summary": "## AI Committee V3 (Debate)\n\n### Chair Corrections (Drift Defense)\n- Chair: Tightened target_vol_risk_on (0.16 -> 0.144) due to Drift\n- Chair: Tightened target_vol_risk_on (0.18000000000000002 -> 0.162) due to Drift\n\n- Final Candidates: 3\n1. [risk_manager] {'target_vol_risk_on': 0.15} (KPI: mdd)\n2. [risk_manager] {'target_vol_risk_on': 0.17, 'mdd_penalty_threshold': 0.08} (KPI: mdd)\n3. [risk_manager] {'mdd_penalty_threshold': 0.08} (KPI: mdd)\n",
+  "drift_detected": true,
+  "debate_corrections": [
+    "Chair: Tightened target_vol_risk_on (0.16 -> 0.144) due to Drift",
+    "Chair: Tightened target_vol_risk_on (0.18000000000000002 -> 0.162) due to Drift"
+  ]
+}

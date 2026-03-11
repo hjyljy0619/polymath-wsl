@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "fd9d817c",
+  "created_at": "2026-01-24T17:51:48.652545",
+  "input": {
+    "user_message": "그 다음에 이어지는 말도 맥락이 맞지 않았다고 합니다. 이렇게 끝내는게 아니고 맥락이 맞지 않았네요. 죄송합니다. 이게 더 자연스러운 표현이고 정확한 표현이지!",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "네, 맞습니다. \"맞지 않았네요\"가 더 자연스럽고 정확한 표현입니다. 잘 이해하고 감사합니다.",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

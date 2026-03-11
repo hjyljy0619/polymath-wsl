@@ -1,0 +1,35 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "23d8ae37",
+  "created_at": "2026-03-03T13:12:32.640186",
+  "input": {
+    "user_message": "?ㅻ뒛???댁뒪 ?듭떖留??쎄쾶 ?뺣━?댁쨾",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": [
+      "builder"
+    ]
+  },
+  "output": {
+    "answer_markdown": "[오류] LM Studio 응답 실패: 400.",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

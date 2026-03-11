@@ -1,0 +1,81 @@
+# backup and temporary artifacts
+*.bak
+*.bak.*
+*.bak_*
+*_bak.py
+*_bak.*
+*.orig
+*.tmp
+*.old
+*~
+
+# large/archive patch outputs
+*.zip
+
+# backup folders
+backend_backup_*/
+backup_*/
+tmp_*/
+tmp_v*/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.venv/
+venv/
+venv_wsl/
+
+# node
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+
+# environment files
+*.env
+polymathbackend.env
+
+# large/generated project artifacts
+models/
+ai_analysis_cache/
+_snapshots/
+tmp/
+runtime/
+logs/
+*.log
+shadow_tracking_v34.db
+vault_v35.db
+pyinstaller_log.txt
+tauri_debug.log
+backend_output.log
+Polymathruntimenews_resp*.json
+tmp_news_*.png
+
+# runtime/data artifacts
+backend/vault/
+backend/error_log.txt
+backend/polymath/temp_screener_data/
+backend/polymath/screen_output/
+backend/outputs/
+backend/data/devassist/
+backend/data/ideas/
+backend/data/learning/archive/
+backend/data/learning/events.jsonl
+backend/data/learning/daily_summary.json
+backend/data/learning/news_brief_trace.jsonl
+backend/data/learning/news_brief_trace_latest.json
+backend/data/learning/news_brief_shadow_metrics.jsonl
+backend/data/learning/news_brief_shadow_report_latest.json
+backend/data/learning/news_brief_hard_negatives.jsonl
+
+# editor and OS
+.DS_Store
+Thumbs.db
+.vscode/
+nul
+.local-remotes/

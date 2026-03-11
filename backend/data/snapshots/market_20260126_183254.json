@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-01-26T18:32:53.080440",
+  "markets": [
+    "KR"
+  ],
+  "v34_data": {
+    "file": "C:\\Polymath\\backend\\polymath\\screen_output\\SuperScreener_v34_ProAI_20260126_1338.xlsx",
+    "generated_ts": "20260126_1338",
+    "top_picks": [
+      {
+        "ticker": "440110.KQ",
+        "Reason": "Low Volume",
+        "Score": 0,
+        "Weight": 0,
+        "Investment_Point": "[Watchlist] Near-miss candidate"
+      }
+    ]
+  },
+  "data": {
+    "KR": {
+      "INDICES": {
+        "KOSPI": 4949.59,
+        "KOSDAQ": 1064.41
+      },
+      "EXCHANGE_RATES": {
+        "USD/KRW": 1436.76
+      }
+    }
+  },
+  "snapshot_id": "market_20260126_183254",
+  "created_at": "2026-01-26T18:32:54.078672"
+}

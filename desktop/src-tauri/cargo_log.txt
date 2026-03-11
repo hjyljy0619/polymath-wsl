@@ -1,0 +1,45 @@
+   Compiling tauri v1.8.3
+   Compiling polymath_pro v0.3.0 (C:\Polymath\desktop\src-tauri)
+   Compiling tauri-macros v1.4.7
+error: proc macro panicked
+  --> src\main.rs:93:10
+   |
+93 |     .run(tauri::generate_context!())
+   |          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: message: failed to decode icon C:\Polymath\desktop\src-tauri\icons/icon.ico: Malformed PNG data: Corrupt deflate stream. BadCodeLengthHuffmanTree
+
+error[E0432]: unresolved import `tauri::api::process::Child`
+ --> src\main.rs:8:27
+  |
+8 | use tauri::api::process::{Child, Command, CommandEvent};
+  |                           ^^^^^ no `Child` in `api::process`
+  |
+  = help: consider importing this struct instead:
+          std::process::Child
+
+error[E0599]: no method named `env` found for struct `tauri::api::process::Command` in the current scope
+   --> src\main.rs:48:14
+    |
+ 47 |             cmd = cmd
+    |  _________________-
+ 48 | |             .env("POLYMATH_HOME", home.to_string_lossy().to_string())
+    | |             -^^^ private field, not a method
+    | |_____________|
+    |
+    |
+help: there is a method `envs` with a similar name, but with different arguments
+   --> C:\Users\한정윤\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-1.8.3\src\api\process\command.rs:210:3
+    |
+210 |   pub fn envs(mut self, env: HashMap<String, String>) -> Self {
+    |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0282]: type annotations needed
+  --> src\main.rs:88:21
+   |
+88 |             let _ = child.kill();
+   |                     ^^^^^ cannot infer type
+
+Some errors have detailed explanations: E0282, E0432, E0599.
+For more information about an error, try `rustc --explain E0282`.
+error: could not compile `polymath_pro` (bin "polymath_pro") due to 4 previous errors

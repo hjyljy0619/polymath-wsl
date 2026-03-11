@@ -1,0 +1,1 @@
+{"event_id": "PARAMETER_CHANGE_20260106T191558.907535", "timestamp": "2026-01-06T19:15:58.907535", "event_type": "PARAMETER_CHANGE", "config_version": "16.0", "data_hash": "d4c9202bdbbd", "data": {"param_name": "test", "old_value": 1, "new_value": 2, "source": "verification"}}

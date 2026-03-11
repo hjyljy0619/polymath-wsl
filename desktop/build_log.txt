@@ -1,0 +1,78 @@
+﻿node.exe :    Compiling tauri v1.8.3
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Prog
+ram Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  
+     Compiling tauri v1.8.3:String) [], Remot  
+  eException
+    + FullyQualifiedErrorId : NativeCommandErr 
+   or
+ 
+   Compiling polymath_pro v0.3.0 (C:\Polymath\d
+esktop\src-tauri)
+error: proc macro panicked
+  --> src\main.rs:93:10
+   |
+93 |     .run(tauri::generate_context!())
+   |          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: message: failed to decode icon C:\Po
+lymath\desktop\src-tauri\icons/icon.ico: Malfor
+med PNG data: Corrupt deflate stream. BadCodeLe
+ngthHuffmanTree
+
+error[E0432]: unresolved import `tauri::api::pr
+ocess::Child`
+ --> src\main.rs:8:27
+  |
+8 | use tauri::api::process::{Child, Command, C
+ommandEvent};
+  |                           ^^^^^ no `Child` 
+in `api::process`
+  |
+  = help: consider importing this struct instea
+d:
+          std::process::Child
+
+error[E0599]: no method named `env` found for s
+truct `tauri::api::process::Command` in the cur
+rent scope
+   --> src\main.rs:48:14
+    |
+ 47 |             cmd = cmd
+    |  _________________-
+ 48 | |             .env("POLYMATH_HOME", home.
+to_string_lossy().to_string())
+    | |             -^^^ private field, not a m
+ethod
+    | |_____________|
+    |
+    |
+help: there is a method `envs` with a similar n
+ame, but with different arguments
+   --> C:\Users\?쒖젙??.cargo\registry\src\index.
+crates.io-1949cf8c6b5b557f\tauri-1.8.3\src\api\
+process\command.rs:210:3
+    |
+210 |   pub fn envs(mut self, env: HashMap<Stri
+ng, String>) -> Self {
+    |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^
+
+error[E0282]: type annotations needed
+  --> src\main.rs:88:21
+   |
+88 |             let _ = child.kill();
+   |                     ^^^^^ cannot infer typ
+e
+
+Some errors have detailed explanations: E0282, 
+E0432, E0599.
+For more information about an error, try `rustc
+ --explain E0282`.
+error: could not compile `polymath_pro` (bin "p
+olymath_pro") due to 4 previous errors
+       Error failed to build app: failed to bui
+ld app

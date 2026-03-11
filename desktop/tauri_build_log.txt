@@ -1,0 +1,18 @@
+﻿node.exe : npm error Missing script: "tauri"
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Prog
+ram Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (n 
+   pm error Missing script: "tauri":String) [  
+  ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandErr 
+   or
+ 
+npm error
+npm error To see a list of scripts, run:
+npm error   npm run
+npm error A complete log of this run can be fou
+nd in: C:\Users\?쒖젙??AppData\Local\npm-cache\_l
+ogs\2026-01-14T05_47_28_019Z-debug-0.log

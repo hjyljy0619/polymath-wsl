@@ -1,0 +1,19 @@
+# backup and temporary artifacts
+*.bak
+*.bak.*
+*.bak_*
+*_bak.py
+*_bak.*
+*.orig
+*.tmp
+*.old
+*~
+
+# large/archive patch outputs
+*.zip
+
+# backup folders
+backend_backup_*/
+backup_*/
+tmp_*/
+tmp_v*/

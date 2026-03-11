@@ -1,0 +1,121 @@
+{
+  "name": "replay_risk_off_blocks_buy",
+  "news_items": [
+    {
+      "title": "Global war conflict raises sanctions risk",
+      "snippet": "Tariff escalation expands quickly."
+    },
+    {
+      "title": "Policy briefing warns of prolonged tension",
+      "snippet": "Cross-border conflict remains unresolved."
+    }
+  ],
+  "pool": {
+    "sources": [
+      "fixture_v34"
+    ],
+    "records": [
+      {
+        "ticker": "NVDA",
+        "score": 9.2,
+        "abstain": false,
+        "liquidity_flag": "good",
+        "signal_text": "momentum breakout capex upgrade"
+      },
+      {
+        "ticker": "AAPL",
+        "score": 7.0,
+        "abstain": false,
+        "liquidity_flag": "good",
+        "signal_text": "range but resilient cashflow"
+      },
+      {
+        "ticker": "MSFT",
+        "score": 8.1,
+        "abstain": false,
+        "liquidity_flag": "good",
+        "signal_text": "rebound upgrade momentum"
+      },
+      {
+        "ticker": "005930.KS",
+        "score": 8.4,
+        "abstain": false,
+        "liquidity_flag": "good",
+        "signal_text": "guidance up momentum"
+      },
+      {
+        "ticker": "000660.KS",
+        "score": 7.9,
+        "abstain": false,
+        "liquidity_flag": "good",
+        "signal_text": "breakout and capex expansion"
+      }
+    ]
+  },
+  "expected_summary": {
+    "market_gate": {
+      "regime": "risk_off",
+      "regime_label": "Risk-Off",
+      "risk_score": 12,
+      "top_pick_enabled": false,
+      "new_buy_allowed": false
+    },
+    "top_picks": {
+      "kr": null,
+      "us": null,
+      "overall": null
+    },
+    "kr7": [
+      "005930.KS",
+      "000660.KS",
+      "373220.KS",
+      "005380.KS",
+      "EWY",
+      "BIL",
+      "IEF"
+    ],
+    "us7": [
+      "NVDA",
+      "MSFT",
+      "AAPL",
+      "AMZN",
+      "BIL",
+      "IEF",
+      "GLD"
+    ],
+    "selection_formula": "composite = 0.45*score + 0.20*liquidity + 0.15*sector_diversification + 0.20*acceleration",
+    "status_counts": {
+      "kr": {
+        "BUY": 0,
+        "WATCH": 4,
+        "HEDGE": 3
+      },
+      "us": {
+        "BUY": 0,
+        "WATCH": 4,
+        "HEDGE": 3
+      },
+      "all": {
+        "BUY": 0,
+        "WATCH": 8,
+        "HEDGE": 6
+      }
+    },
+    "equity_buy_tickers": {
+      "kr": [],
+      "us": []
+    },
+    "defensive_hedge_tickers": {
+      "kr": [
+        "EWY",
+        "BIL",
+        "IEF"
+      ],
+      "us": [
+        "BIL",
+        "IEF",
+        "GLD"
+      ]
+    }
+  }
+}

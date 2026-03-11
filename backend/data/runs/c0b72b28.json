@@ -1,0 +1,35 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "c0b72b28",
+  "created_at": "2026-02-20T18:22:57.808798",
+  "input": {
+    "user_message": "오늘의 뉴스 기반으로 미국/한국 중기(3~12개월) 투자 아이디어를 리포트로 만들어줘. 실시간 단타는 제외하고, 종목선정과 대응 가이드를 포함해줘.",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": [
+      "learner"
+    ]
+  },
+  "output": {
+    "answer_markdown": "# 🏆 [Fallback] 창발적 분석 (데이터 부족)\nstatus: proposed\nscope: GLOBAL\nscore: 50\ntitle: 시장 데이터 부족에 따른 방어적 관망\n\n필수 데이터(뉴스/시세)가 부족하여 정밀한 창발 분석을 수행할 수 없습니다.\n하지만 현재 시장 상황에서는 '현금 비중 확대'와 '리스크 관리'가 최우선 전략일 가능성이 높습니다.\n데이터가 확보되는 대로 다시 분석해 주세요.\n\n## 🔎 Evidence (근거) 요약\n- MarketSnapshot: ✅ 2026-02-20T18:22:57.805799 / source=yahoo_v7(+yfinance_fallback) / symbols=47개\n- NewsTop3 themes: {'EU': 3, 'JP': 3, 'US': 3, 'KR': 3, 'CN': 3}\n- Regime analogs: ✅ 2개 (과거-현재 연결 힌트)\n- v34 status: ✅ candidates=0 / candidates=0 → 오늘 스크리너 미실행/후보없음/파싱 실패 가능 / 마지막 v34 파일이 604h 전(오늘 최신 아님 가능)\n- Outcome feedback: ✅ recent=20 (아이디어 '성과' 학습 신호)",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

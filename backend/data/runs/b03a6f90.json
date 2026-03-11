@@ -1,0 +1,44 @@
+{
+  "id": "b03a6f90",
+  "timestamp": "2026-01-15 20:38:13",
+  "message": "오늘 뉴스가 뭐야",
+  "answer": "사용자님! 오늘의 뉴스는 다양한 분야에서 흥미로운 사건들이 발생했습니다. \n\n중국은 지난달 31일부터 1년간의 여행 제한을 lifted 하셨다고 합니다. \n\n미국에서는 1월 9일, NASA는 우주 비행사 제이미 크리센슈프를 포함한 4명의 우주 비행사를 보낸다는 계획을 발표했습니다. \n\n또한, 1월 10일, 일본은 2024년 3월 9일부터 1년간의 여행 제한을 lifted 하신다고 발표했습니다.\n\n이와 같은 뉴스들은 세계적인 관심을 받고 있으며, 다양한 분야에서 흥미로운 사건들이 발생하고 있습니다.",
+  "plan": {
+    "label": "FAST → REASON → VERIFY → SYNTH",
+    "steps": [
+      {
+        "name": "FAST",
+        "role": "fast",
+        "provider": "fast",
+        "notes": "빠른 초안/아웃라인"
+      },
+      {
+        "name": "REASON",
+        "role": "reasoner",
+        "provider": "reasoner",
+        "notes": "가설/추론"
+      },
+      {
+        "name": "VERIFY",
+        "role": "verifier",
+        "provider": "verifier",
+        "notes": "주장/논리 점검"
+      },
+      {
+        "name": "SYNTH",
+        "role": "synth",
+        "provider": "synth",
+        "notes": "최종 종합"
+      }
+    ],
+    "mode": "대화",
+    "sensitivity": "public"
+  },
+  "metrics": {
+    "portfolio": {}
+  },
+  "series": {
+    "equity": [],
+    "drawdown": []
+  }
+}

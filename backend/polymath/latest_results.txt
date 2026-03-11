@@ -1,0 +1,38 @@
+[Backtest] Loaded config from D:\temp\v34\deployment_config.json
+  CAUTION: exposure=0.75, stocks=0.5
+  RISK_OFF: exposure=0.55, stocks=0.3
+Fetching data for 38 tickers...
+  Data loaded: 4780 rows
+
+============================================================
+BACKTEST RESULTS SUMMARY
+============================================================
+
+>>> 2008 Financial Crisis (2008-01-01 ~ 2009-03-01)
+  Strategy: 0.0% | SPY: -47.8% | Diff: +47.8%
+
+>>> 2018 Trade War (2018-09-01 ~ 2018-12-31)
+  Strategy: -40.0% | SPY: -12.9% | Diff: -27.2%
+
+>>> 2020 Covid Crash (2020-02-01 ~ 2020-04-01)
+  Strategy: -5.0% | SPY: -23.6% | Diff: +18.6%
+
+>>> 2022 Inflation Bear (2022-01-01 ~ 2022-12-31)
+  Strategy: -27.2% | SPY: -18.6% | Diff: -8.5%
+
+>>> 2023 AI Rally (2023-01-01 ~ 2024-01-01)
+  Strategy: 31.4% | SPY: 26.7% | Diff: +4.7%
+
+>>> Full History (2010-01-01 ~ 2024-12-01)
+  Strategy: 1243.8% | SPY: 598.1% | Diff: +645.7%
+
+============================================================
+Scenario                  |   Strategy |        SPY |       Diff
+------------------------------------------------------------
+2008 Financial Crisis     |       0.0% |     -47.8% |     +47.8%
+2018 Trade War            |     -40.0% |     -12.9% |     -27.2%
+2020 Covid Crash          |      -5.0% |     -23.6% |     +18.6%
+2022 Inflation Bear       |     -27.2% |     -18.6% |      -8.5%
+2023 AI Rally             |      31.4% |      26.7% |      +4.7%
+Full History              |    1243.8% |     598.1% |    +645.7%
+============================================================

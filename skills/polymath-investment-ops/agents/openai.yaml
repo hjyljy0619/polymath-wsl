@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polymath Investment Ops"
+  short_description: "Operate and validate v34 investment emergence logic and outputs."
+  default_prompt: "Use this skill when updating or validating Polymath investment pipeline behavior, risk gates, and result endpoints."

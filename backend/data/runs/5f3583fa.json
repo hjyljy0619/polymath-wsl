@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "5f3583fa",
+  "created_at": "2026-02-05T20:20:56.493413",
+  "input": {
+    "user_message": "c:\\Polymath\\backend\\test_repair.py 파일의 say_hi 함수를 say_hello로 수정하고 메시지도 'Hello World'로 바꿔줘",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "[WARNING] Ollama 연결 필요. 'ollama serve'를 실행해주세요.\n\n⚠️ 수정할 코드를 생성하지 못했습니다. 전체 코드가 포함되어 있는지 확인해주세요.",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

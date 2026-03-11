@@ -1,0 +1,126 @@
+{
+  "_meta": {
+    "generated_ts": "2026-01-30T19:37:04"
+  },
+  "quotes": {
+    "005930.KS": {
+      "ticker": "005930.KS",
+      "price": 163100.0,
+      "currency": "KRW",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "036540.KQ": {
+      "ticker": "036540.KQ",
+      "price": 7910.0,
+      "currency": "KRW",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "NEM": {
+      "ticker": "NEM",
+      "price": 126.91000366210938,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "ALB": {
+      "ticker": "ALB",
+      "price": 180.60000610351562,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "396500.KS": {
+      "ticker": "396500.KS",
+      "price": 30045.0,
+      "currency": "KRW",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "047810.KS": {
+      "ticker": "047810.KS",
+      "price": 168400.0,
+      "currency": "KRW",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "031980.KQ": {
+      "ticker": "031980.KQ",
+      "price": 80300.0,
+      "currency": "KRW",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "000660.KS": {
+      "ticker": "000660.KS",
+      "price": 914000.0,
+      "currency": "KRW",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "price": 192.42999267578125,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "price": 433.4800109863281,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "AAPL": {
+      "ticker": "AAPL",
+      "price": 258.17498779296875,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "^KS11": {
+      "ticker": "^KS11",
+      "price": 5264.16015625,
+      "currency": "IDX",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "^GSPC": {
+      "ticker": "^GSPC",
+      "price": 6966.27001953125,
+      "currency": "IDX",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "^VIX": {
+      "ticker": "^VIX",
+      "price": 18.979999542236328,
+      "currency": "IDX",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "USDKRW=X": {
+      "ticker": "USDKRW=X",
+      "price": 1441.9100341796875,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "GC=F": {
+      "ticker": "GC=F",
+      "price": 5101.10009765625,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    },
+    "CL=F": {
+      "ticker": "CL=F",
+      "price": 64.5199966430664,
+      "currency": "USD",
+      "asof": "2026-01-30T19:37:04",
+      "source": "yahoo(yfinance_intraday)"
+    }
+  }
+}

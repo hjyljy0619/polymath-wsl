@@ -1,0 +1,12 @@
+{
+  "name": "polymath-pro-desktop",
+  "private": true,
+  "version": "0.3.0",
+  "scripts": {
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.0"
+  }
+}

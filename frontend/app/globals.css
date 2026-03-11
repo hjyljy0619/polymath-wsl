@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Warm Beige Theme (Antigravity Style) */
+  --bg: #fdfbf7;
+  --panel: #f2efe9;
+  --panel2: #e6e2d8;
+  --stroke: #dcd6ca;
+  --text: #33312e;
+  --muted: #8a8680;
+
+  /* Status Colors */
+  --blue: #60a5fa;
+  --green: #4ade80;
+  --yellow: #facc15;
+  --violet: #9aa9ff;
+  --red: #ff6b6b;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  overflow-y: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--panel);
+  /* border: 1px solid var(--stroke); -> Remove thick border */
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  /* 18px -> 12px for less bubbly look */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.btn {
+  border: 1px solid var(--stroke);
+  background: var(--panel2);
+  border-radius: 14px;
+}
+
+.tab {
+  border: 1px solid var(--stroke);
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.tabActive {
+  background: var(--panel2);
+  color: var(--text);
+}
+
+.pill {
+  border: 1px solid var(--stroke);
+  background: var(--panel);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.pillFast {
+  border-color: var(--blue);
+}
+
+.pillReason {
+  border-color: var(--yellow);
+}
+
+.pillVerify {
+  border-color: var(--green);
+}
+
+.pillSynth {
+  border-color: var(--violet);
+}
+
+.pillPrivacy {
+  border-color: var(--red);
+}
+
+/* Hide Next.js Error Toast/Overlay (Requested by User) - DISABLED FOR DEBUGGING */
+/*
+[data-nextjs-toast],
+[data-nextjs-dialog-overlay] {
+  display: none !important;
+}
+
+nextjs-portal {
+  display: none !important;
+}
+*/

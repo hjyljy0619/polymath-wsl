@@ -1,0 +1,121 @@
+{
+  "session_id": "session_20260105_141119",
+  "session_date": "2026-01-05 14:11",
+  "final_proposals": [
+    {
+      "role": "crisis_manager",
+      "item": {
+        "changes": {
+          "target_vol_risk_off": 0.060000000000000005
+        },
+        "rationale": "V14 Gen (Seed 1767595382)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [],
+        "metrics_audit": {
+          "TAIL_RISK": {
+            "contributors": [],
+            "score": 0.0
+          },
+          "TURNOVER": {
+            "contributors": [],
+            "score": 0.0
+          },
+          "WHIPSAW": {
+            "contributors": [],
+            "score": 0.0
+          }
+        },
+        "metrics_audit_summary": {}
+      },
+      "score": 73.59674082873173,
+      "changes": {
+        "target_vol_risk_off": 0.07
+      },
+      "rationale": "[crisis_manager] V14"
+    },
+    {
+      "role": "regime_trader",
+      "item": {
+        "changes": {
+          "vix_fear_threshold": 37
+        },
+        "rationale": "V14 Gen (Seed 1767592187)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [],
+        "metrics_audit": {
+          "TAIL_RISK": {
+            "contributors": [],
+            "score": 0.0
+          },
+          "TURNOVER": {
+            "contributors": [],
+            "score": 0.0
+          },
+          "WHIPSAW": {
+            "contributors": [],
+            "score": 0.0
+          }
+        },
+        "metrics_audit_summary": {}
+      },
+      "score": 71.28400379304622,
+      "changes": {
+        "vix_fear_threshold": 38
+      },
+      "rationale": "[regime_trader] V14"
+    },
+    {
+      "role": "alpha_strategist",
+      "item": {
+        "changes": {
+          "min_score_risk_on": 65,
+          "progress_rate_min": 0.6
+        },
+        "rationale": "V14 Gen (Seed 1767590548)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [],
+        "metrics_audit": {
+          "TAIL_RISK": {
+            "contributors": [],
+            "score": 0.0
+          },
+          "TURNOVER": {
+            "contributors": [],
+            "score": 0.0
+          },
+          "WHIPSAW": {
+            "contributors": [],
+            "score": 0.0
+          }
+        },
+        "metrics_audit_summary": {}
+      },
+      "score": 66.8124165994905,
+      "changes": {
+        "min_score_risk_on": 65,
+        "progress_rate_min": 0.6
+      },
+      "rationale": "[alpha_strategist] V14"
+    }
+  ],
+  "rejected_proposals": [],
+  "total_proposals": 5,
+  "debate_log": [],
+  "failures_analyzed": {},
+  "prescriptions_generated": []
+}

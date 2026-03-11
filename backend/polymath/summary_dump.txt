@@ -1,0 +1,21 @@
+Reading d:/temp/v34/screen_output\SuperScreener_v34_ProAI_20251218_1250.xlsx...
+
+=== Portfolio_Summary Content ===
+           Category                  Item            Value                          Note
+0  Asset Allocation          Stock Weight           100.0%                        Normal
+1  Asset Allocation           Cash Weight             0.0%  Safety Buffer (Risk Control)
+2     Risk Analysis  Portfolio Volatility             0.0%                   Target: 10%
+3     Market Regime              US (SPY)   Bull (Risk-On)                  MA200 Filter
+4     Market Regime            KR (^KS11)  Bear (Risk-Off)                  MA200 Filter
+5     System Health     Performance Check          WARNING             Win 5%, Ret -3.3%
+
+=== Top Picks (for context) ===
+Could not read Top_Picks: "['Regime'] not in index"
+
+=== Near Misses (Top 5) ===
+   ticker  Score                           Reason         Close
+      PWR      0     Weak Trend (Slope 3.5% < 5%)    414.250000
+     AAPL      0 Extreme Tail Risk (CVaR -100.0%)    271.839996
+      WDC      0 Extreme Tail Risk (CVaR -100.0%)    166.259995
+010120.KS      0 Extreme Tail Risk (CVaR -100.0%) 459500.000000
+094170.KQ      0 Extreme Tail Risk (CVaR -100.0%)  28750.000000

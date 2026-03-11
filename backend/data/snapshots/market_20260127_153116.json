@@ -1,0 +1,42 @@
+{
+  "snapshot_id": "market_20260127_153116",
+  "captured_at": "2026-01-27T15:31:12.784883",
+  "markets": [
+    "KR"
+  ],
+  "symbols": [
+    "^KS11",
+    "^KQ11",
+    "USDKRW=X"
+  ],
+  "sources": [
+    {
+      "kind": "yfinance",
+      "note": "Real-time API capture"
+    }
+  ],
+  "quotes": {
+    "^KS11": {
+      "last": 5078.76
+    },
+    "^KQ11": {
+      "last": 1080.36
+    },
+    "USDKRW=X": {
+      "last": 1445.48
+    }
+  },
+  "v34": null,
+  "data": {
+    "KR": {
+      "INDICES": {
+        "KOSPI": 5078.76,
+        "KOSDAQ": 1080.36
+      },
+      "EXCHANGE_RATES": {
+        "USD/KRW": 1445.48
+      }
+    }
+  },
+  "created_at": "2026-01-27T15:31:16.257583"
+}

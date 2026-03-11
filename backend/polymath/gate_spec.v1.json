@@ -1,0 +1,95 @@
+{
+    "schema_version": "gate_spec.v1",
+    "gates": [
+        {
+            "gate_id": "G0_SCHEMA",
+            "name": "스키마 정합성",
+            "must_pass": true,
+            "description": "JSON이 스키마에 완전 부합하고 필수 필드가 누락되지 않았는지 확인",
+            "checks": [
+                {
+                    "code": "SCHEMA_VALID",
+                    "fail_code": "F_G0_001",
+                    "description": "IdeaCard 필수 필드 누락 (risk_plan.max_loss, action_plan.steps 등)"
+                },
+                {
+                    "code": "FIELD_COUNT",
+                    "fail_code": "F_G0_002",
+                    "description": "assumptions < 2 또는 steps < 3"
+                }
+            ]
+        },
+        {
+            "gate_id": "G1_REALITY",
+            "name": "현실성/실행가능성",
+            "must_pass": true,
+            "description": "구체적이고 현실적이며 실천 가능한 계획인지 확인",
+            "checks": [
+                {
+                    "code": "PLAN_CONCRETE",
+                    "fail_code": "F_G1_001",
+                    "description": "실행계획이 구체적이지 않음 ('AI가 알아서' 등)"
+                },
+                {
+                    "code": "RESOURCE_CHECK",
+                    "fail_code": "F_G1_002",
+                    "description": "접근 권한이나 데이터가 없는데 핵심 전제로 사용됨"
+                },
+                {
+                    "code": "STEPS_DETAIL",
+                    "fail_code": "F_G1_003",
+                    "description": "비용/시간 추정 및 성공 기준 누락"
+                }
+            ]
+        },
+        {
+            "gate_id": "G2_RISK",
+            "name": "리스크 Fail-Closed",
+            "must_pass": true,
+            "description": "최대 손실, 무효화 조건, 반대 논거가 명확한지 확인",
+            "checks": [
+                {
+                    "code": "MAX_LOSS_CLEAR",
+                    "fail_code": "F_G2_001",
+                    "description": "'손절 없음', '언젠간 오른다' 등의 막연한 태도"
+                },
+                {
+                    "code": "INVALIDATION_COND",
+                    "fail_code": "F_G2_002",
+                    "description": "무효화 조건이 '상황 봐서' 같이 모호함"
+                }
+            ]
+        },
+        {
+            "gate_id": "G3_VERIFICATION",
+            "name": "검증 계획 Completeness",
+            "must_pass": true,
+            "description": "입력-추론-검증-저장 루틴이 명확한지 확인",
+            "checks": [
+                {
+                    "code": "CHECK_COUNT",
+                    "fail_code": "F_G3_001",
+                    "description": "검증 항목이 2개 미만"
+                },
+                {
+                    "code": "CRITERIA_CLEAR",
+                    "fail_code": "F_G3_002",
+                    "description": "합격 기준(수치/판정규칙) 부재 또는 '뉴스 보기' 수준"
+                }
+            ]
+        },
+        {
+            "gate_id": "G4_NOVELTY",
+            "name": "중복/재탕 방지",
+            "must_pass": false,
+            "description": "과거 아이디어와 차별화되는지 확인 (창발성 유지)",
+            "checks": [
+                {
+                    "code": "DUPLICATE_MECHANISM",
+                    "fail_code": "W_G4_001",
+                    "description": "동일한 메커니즘 반복 (예: 뻔한 AI 반도체 수요 논리)"
+                }
+            ]
+        }
+    ]
+}

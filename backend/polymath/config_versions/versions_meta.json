@@ -1,0 +1,104 @@
+{
+  "versions": [
+    {
+      "id": "20251229_183300",
+      "filename": "config_v20251229_183300.json",
+      "timestamp": "2025-12-29T18:33:00.619555",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    },
+    {
+      "id": "20251230_092140",
+      "filename": "config_v20251230_092140.json",
+      "timestamp": "2025-12-30T09:21:40.684537",
+      "tag": "pre_evolution",
+      "metrics": {}
+    },
+    {
+      "id": "20251230_092140",
+      "filename": "config_v20251230_092140.json",
+      "timestamp": "2025-12-30T09:21:40.733627",
+      "tag": "post_evolution",
+      "metrics": {}
+    },
+    {
+      "id": "20251230_092407",
+      "filename": "config_v20251230_092407.json",
+      "timestamp": "2025-12-30T09:24:07.607226",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    },
+    {
+      "id": "20251231_094824",
+      "filename": "config_v20251231_094824.json",
+      "timestamp": "2025-12-31T09:48:24.066225",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    },
+    {
+      "id": "20251231_103735",
+      "filename": "config_v20251231_103735.json",
+      "timestamp": "2025-12-31T10:37:35.096904",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    },
+    {
+      "id": "20251231_111059",
+      "filename": "config_v20251231_111059.json",
+      "timestamp": "2025-12-31T11:10:59.656583",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    },
+    {
+      "id": "20251231_140559",
+      "filename": "config_v20251231_140559.json",
+      "timestamp": "2025-12-31T14:05:59.935023",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    },
+    {
+      "id": "20251231_142231",
+      "filename": "config_v20251231_142231.json",
+      "timestamp": "2025-12-31T14:22:31.456470",
+      "tag": "test",
+      "metrics": {
+        "total_return": 0.15,
+        "mdd": 0.08,
+        "sharpe": 1.2,
+        "fitness": 25.5
+      }
+    }
+  ],
+  "current": "20251231_142231",
+  "best": "20251229_183300"
+}

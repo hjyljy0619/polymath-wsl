@@ -1,0 +1,61 @@
+
+    def _handle_pending_modifications(self, user_input: str) -> Optional[str]:
+        """대기 중인 수정 요청 처리"""
+        pending_proposals = self.file_writer.get_pending_proposals()
+        if pending_proposals:
+            last_proposal = pending_proposals[-1]
+            pid = last_proposal['id']
+            
+            # 긍정 응답 감지 (수정 승인)
+            approval_keywords = ["응", "어", "진행해", "수정해", "승인", "좋아", "해줘", "오키", "ok", "yes"]
+            if any(k == user_input.strip().lower() or user_input.startswith(k) for k in approval_keywords):
+                success, msg = self.file_writer.apply_modification(pid)
+                return msg + "\n\n수정이 완료되었습니다! 😊"
+            
+            # 부정 응답 감지 (취소)
+            cancel_keywords = ["아니", "취소", "하지마", "no", "cancel"]
+            if any(k == user_input.strip().lower() for k in cancel_keywords):
+                success, msg = self.file_writer.cancel_modification(pid)
+                return "네, 수정을 취소했습니다. 😊"
+        return None
+
+    def _get_quick_response(self, user_input: str) -> Optional[str]:
+        simple_responses = {
+            "안녕": "안녕하세요! 😊",
+            "고마워": "별말씀을요! 😊",
+            "ㅋㅋ": "ㅎㅎ 😊",
+        }
+        for key, resp in simple_responses.items():
+            if key in user_input.lower():
+                self.conversation.add_turn(user_input, resp)
+                return resp
+        return None
+
+    def _build_analysis_context(self, user_input: str, file_content: str = None) -> str:
+        """분석 에이전트를 위한 컨텍스트 조립 (파일, 검색, 로직 포함)"""
+        context = ""
+        
+        # 1. 파일 컨텍스트
+        if file_content:
+             context += f"\n[File Content]\n{file_content}\n"
+        
+        # 2. Logic Core 추가
+        logic_result = self.logic.calculate_anything(user_input)
+        if logic_result:
+            context += f"\n[Logic Analysis]\n{logic_result}\n"
+            
+        return context
+
+    def _should_trigger_alchemist(self, user_input: str) -> bool:
+        keywords = ["분석해줘", "관점으로", "어떻게 생각해", "창발적", "심층 분석", "다각도", "의견"]
+        return any(kw in user_input for kw in keywords)
+
+    def _run_alchemist(self, user_input: str, context: str) -> str:
+        insight = ""
+        try:
+            cross_result = self.alchemist.cross_lens_analysis(user_input)
+            if cross_result.get("cross_analysis"):
+                insight += f"\n\n## 🔮 초학문적 창발 분석\n{cross_result['cross_analysis']}"
+        except Exception as e:
+            print(f"Alchemist error: {e}")
+        return insight

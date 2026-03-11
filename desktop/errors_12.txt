@@ -1,0 +1,13 @@
+      Adding error-code v3.3.2
+      Adding quick-error v2.0.1
+      Adding thiserror v2.0.17
+      Adding thiserror-impl v2.0.17
+  Downloaded error-code v3.3.2
+  Downloaded quick-error v2.0.1
+  Downloaded thiserror-impl v2.0.17
+  Downloaded thiserror v2.0.17
+   Compiling thiserror v2.0.17
+   Compiling thiserror-impl v2.0.17
+   Compiling error-code v3.3.2
+error: proc macro panicked
+error: could not compile `polymath_pro` (bin "polymath_pro") due to 1 previous error; 2 warnings emitted

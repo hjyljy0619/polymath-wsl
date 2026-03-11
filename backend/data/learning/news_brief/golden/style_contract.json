@@ -1,0 +1,14 @@
+{
+  "required_section_patterns": [
+    "(?m)^##\\s*오늘 3줄 요약\\s*$",
+    "(?m)^##\\s*핵심 뉴스\\s*[34]건\\s*$",
+    "(?m)^##\\s*오늘 액션 3개\\s*$"
+  ],
+  "banned_phrases": [
+    "추가 근거 확인 필요",
+    "핵심 사실 확인 중입니다",
+    "관련 사실 확인 중입니다"
+  ],
+  "require_three_line_summary_items": 3,
+  "require_three_action_items": 3
+}

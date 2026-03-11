@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "c1c9ea69",
+  "created_at": "2026-01-24T17:50:13.319404",
+  "input": {
+    "user_message": "아니 지금 만나서 반갑다고 인사한건데 라고 내가 질문했잖아? 그때 너의 대답은 정말이지요. 그건 맞습니다. 전에 말한대로 반갑게 인사했어요. 이렇게 말하는건 맥락이 안맞는데.",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "네, 맞습니다. 처음 인사할 때는 이름을 언급하지 말았어야 해요. 그때는 그냥 '반갑습니다'나 '안녕히 계시길 바랍니다'와 같은 일반적인 인사말을 했어야 했어요.",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

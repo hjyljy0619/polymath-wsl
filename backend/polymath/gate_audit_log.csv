@@ -1,0 +1,4 @@
+timestamp,candidate_id,source,stage,outcome,reason,score,meta
+2026-01-05 14:31:35,cand_1767591095_3527,committee_v16_risk_manager,final,pass,Promoted,57.5,{'audit_summary': {}; 'hypothesis': {'target_metric': 'MDD decrease by 10%'; 'fail_condition': 'MDD > 10%'; 'expected_side_effect': 'Profit decrease likely'; 'mitigation_plan': 'Revert if bull market'}}
+2026-01-05 14:39:21,cand_1767591561_6400,committee_v16_risk_manager,final,pass,Promoted,57.5,{'audit_summary': {}; 'hypothesis': {'target_metric': 'MDD decrease by 10%'; 'fail_condition': 'MDD > 10%'; 'expected_side_effect': 'Profit decrease likely'; 'mitigation_plan': 'Revert if bull market'}}
+2026-01-05 14:45:17,cand_1767591917_8244,committee_v16_risk_manager,final,pass,Promoted,57.5,{'audit_summary': {}; 'hypothesis': {'target_metric': 'MDD decrease by 10%'; 'fail_condition': 'MDD > 10%'; 'expected_side_effect': 'Profit decrease likely'; 'mitigation_plan': 'Revert if bull market'}}

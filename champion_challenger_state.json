@@ -1,0 +1,22 @@
+{
+  "challengers": {
+    "v42_20260119": {
+      "stage": "PAPER",
+      "config": {
+        "source": "auto"
+      },
+      "start_date": "2026-01-19T08:54:01.608068",
+      "days_in_stage": 0,
+      "last_promotion_date": null,
+      "metrics": {
+        "returns": [],
+        "mdd": 0,
+        "win_rate": 0,
+        "sharpe": 0,
+        "trade_count": 0
+      }
+    }
+  },
+  "champion": null,
+  "saved_at": "2026-01-19T08:54:01.608068"
+}

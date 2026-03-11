@@ -1,0 +1,81 @@
+{
+  "snapshot_id": "market_20260206_130048",
+  "captured_at": "2026-02-06T13:00:47.250442",
+  "markets": [
+    "KR",
+    "US"
+  ],
+  "symbols": [
+    "^KS11",
+    "^KQ11",
+    "USDKRW=X",
+    "^GSPC",
+    "^IXIC"
+  ],
+  "sources": [
+    {
+      "kind": "yfinance",
+      "note": "Real-time API capture"
+    }
+  ],
+  "quotes": {
+    "^KS11": {
+      "last": 5061.9
+    },
+    "^KQ11": {
+      "last": 1083.94
+    },
+    "USDKRW=X": {
+      "last": 1470.18
+    },
+    "^GSPC": {
+      "last": 6798.4
+    },
+    "^IXIC": {
+      "last": 22540.59
+    }
+  },
+  "v34": null,
+  "data": {
+    "KR": {
+      "INDICES": {
+        "KOSPI": 5061.9,
+        "KOSDAQ": 1083.94
+      },
+      "EXCHANGE_RATES": {
+        "USD/KRW": 1470.18
+      }
+    },
+    "US": {
+      "INDICES": {
+        "S&P 500": 6798.4,
+        "NASDAQ": 22540.59,
+        "DOW": null,
+        "RUSSELL 2000": null,
+        "VIX": null
+      },
+      "ETFS": {
+        "SPY": null,
+        "QQQ": null,
+        "IWM": null,
+        "SOXX": null,
+        "ARKK": null
+      },
+      "BONDS": {
+        "TLT": null,
+        "IEF": null,
+        "HYG": null,
+        "LQD": null
+      },
+      "COMMODITIES": {
+        "GOLD": null,
+        "SILVER": null,
+        "OIL": null
+      },
+      "FX": {
+        "DXY": null
+      }
+    }
+  },
+  "created_at": "2026-02-06T13:00:48.927038"
+}

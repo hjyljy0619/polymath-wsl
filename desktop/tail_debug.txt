@@ -1,0 +1,7 @@
+문자열에 " 종결자가 없습니다.
+    + CategoryInfo          : ParserError: 
+    (:) [], ParentContainsErrorRecordExce  
+  ption
+    + FullyQualifiedErrorId : TerminatorEx 
+   pectedAtEndOfString
+ 

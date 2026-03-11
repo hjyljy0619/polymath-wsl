@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "9bc1e180",
+  "created_at": "2026-02-03T13:10:38.172663",
+  "input": {
+    "user_message": "오늘의 창발적 아이디어는?",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "창발 아이디어 생성에 실패했습니다. (내부 오류)\n\n## 🔎 Evidence (근거) 요약\n- MarketSnapshot: ✅ 2026-02-03T13:10:38.169548 / source=yahoo_v7(+yfinance_fallback) / symbols=47개\n- NewsTop3 themes: (0) - 수집 실패 또는 필터링 결과 없음 (Vault fallback도 비어있음)\n- Regime analogs: (0) - 시그널 부족\n- v34 status: ✅ candidates=0 / candidates=0 → 오늘 스크리너 미실행/후보없음/파싱 실패 가능 / 마지막 v34 파일이 191h 전(오늘 최신 아님 가능)\n- Outcome feedback: ✅ recent=20 (아이디어 '성과' 학습 신호)",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

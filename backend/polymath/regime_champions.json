@@ -1,0 +1,59 @@
+{
+  "champions": {
+    "RISK_ON": {
+      "config_id": "aggressive_v1",
+      "config": {
+        "exposure_cap": 1.0
+      },
+      "metrics": {
+        "sharpe": 1.5,
+        "mdd": 0.12
+      },
+      "registered_at": "2025-12-31T16:23:48.895221",
+      "profile": {
+        "exposure_cap": 1.0,
+        "target_vol": 0.2,
+        "description": "공격적 - 시장 상승기"
+      }
+    },
+    "RISK_OFF": {
+      "config_id": "defensive_v1",
+      "config": {
+        "exposure_cap": 0.5
+      },
+      "metrics": {
+        "sharpe": 0.8,
+        "mdd": 0.05
+      },
+      "registered_at": "2025-12-31T16:23:48.913062",
+      "profile": {
+        "exposure_cap": 0.5,
+        "target_vol": 0.12,
+        "description": "방어적 - 시장 불확실"
+      }
+    },
+    "CRISIS": {
+      "config_id": "crisis_v1",
+      "config": {
+        "exposure_cap": 0.2
+      },
+      "metrics": {
+        "sharpe": 0.3,
+        "mdd": 0.03
+      },
+      "registered_at": "2025-12-31T16:23:48.930658",
+      "profile": {
+        "exposure_cap": 0.2,
+        "target_vol": 0.08,
+        "description": "극보수 - 위기 구간"
+      }
+    }
+  },
+  "current_regime": "CRISIS",
+  "challengers": {
+    "RISK_ON": {},
+    "RISK_OFF": {},
+    "CRISIS": {}
+  },
+  "updated_at": "2025-12-31T16:23:48.969091"
+}

@@ -1,0 +1,569 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "$id": "https://polymath.local/schemas/idea_card.schema.json",
+    "title": "Polymath Idea Card",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+        "id",
+        "created_at",
+        "type",
+        "title",
+        "one_liner",
+        "thesis",
+        "domains",
+        "assumptions",
+        "signals",
+        "action_plan",
+        "risk_plan",
+        "validation_plan",
+        "evidence",
+        "gates",
+        "provenance"
+    ],
+    "properties": {
+        "id": {
+            "type": "string",
+            "description": "Unique id (e.g., uuid4 short or full uuid)"
+        },
+        "created_at": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "type": {
+            "type": "string",
+            "description": "Idea category",
+            "enum": [
+                "investment_opportunity",
+                "macro_thesis",
+                "research_hypothesis",
+                "system_improvement",
+                "other"
+            ]
+        },
+        "title": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 120
+        },
+        "one_liner": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 240,
+            "description": "One sentence summary"
+        },
+        "thesis": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "problem",
+                "mechanism",
+                "why_now",
+                "expected_edge"
+            ],
+            "properties": {
+                "problem": {
+                    "type": "string",
+                    "minLength": 20,
+                    "maxLength": 1500
+                },
+                "mechanism": {
+                    "type": "string",
+                    "minLength": 20,
+                    "maxLength": 2000
+                },
+                "why_now": {
+                    "type": "string",
+                    "minLength": 10,
+                    "maxLength": 1200
+                },
+                "expected_edge": {
+                    "type": "string",
+                    "minLength": 10,
+                    "maxLength": 1200
+                }
+            }
+        },
+        "domains": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 12,
+            "items": {
+                "type": "string",
+                "enum": [
+                    "stocks",
+                    "bonds",
+                    "commodities",
+                    "gold",
+                    "silver",
+                    "real_estate",
+                    "crypto",
+                    "fx",
+                    "economy",
+                    "politics",
+                    "law",
+                    "technology",
+                    "society",
+                    "culture",
+                    "sports",
+                    "geography",
+                    "other"
+                ]
+            }
+        },
+        "assumptions": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 12,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "statement",
+                    "test_method",
+                    "fragility"
+                ],
+                "properties": {
+                    "statement": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 400
+                    },
+                    "test_method": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 500
+                    },
+                    "fragility": {
+                        "type": "string",
+                        "enum": [
+                            "low",
+                            "medium",
+                            "high"
+                        ]
+                    }
+                }
+            }
+        },
+        "signals": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 15,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "name",
+                    "direction",
+                    "measurement",
+                    "threshold",
+                    "cadence"
+                ],
+                "properties": {
+                    "name": {
+                        "type": "string",
+                        "minLength": 3,
+                        "maxLength": 120
+                    },
+                    "direction": {
+                        "type": "string",
+                        "enum": [
+                            "up",
+                            "down",
+                            "either"
+                        ]
+                    },
+                    "measurement": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 600
+                    },
+                    "threshold": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                    },
+                    "cadence": {
+                        "type": "string",
+                        "enum": [
+                            "daily",
+                            "weekly",
+                            "monthly",
+                            "quarterly",
+                            "event_driven"
+                        ]
+                    }
+                }
+            }
+        },
+        "action_plan": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "time_horizon_days",
+                "steps",
+                "deliverables"
+            ],
+            "properties": {
+                "time_horizon_days": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 3650
+                },
+                "steps": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 12,
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "step",
+                            "how",
+                            "cost_estimate",
+                            "time_estimate",
+                            "success_criteria"
+                        ],
+                        "properties": {
+                            "step": {
+                                "type": "string",
+                                "minLength": 5,
+                                "maxLength": 200
+                            },
+                            "how": {
+                                "type": "string",
+                                "minLength": 10,
+                                "maxLength": 1200
+                            },
+                            "cost_estimate": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 120
+                            },
+                            "time_estimate": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 120
+                            },
+                            "success_criteria": {
+                                "type": "string",
+                                "minLength": 5,
+                                "maxLength": 400
+                            }
+                        }
+                    }
+                },
+                "deliverables": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 10,
+                    "items": {
+                        "type": "string",
+                        "minLength": 3,
+                        "maxLength": 120
+                    }
+                }
+            }
+        },
+        "risk_plan": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "max_loss",
+                "invalidation_conditions",
+                "counterarguments",
+                "mitigations"
+            ],
+            "properties": {
+                "max_loss": {
+                    "type": "string",
+                    "minLength": 3,
+                    "maxLength": 120,
+                    "description": "Concrete max loss / stop / risk budget statement"
+                },
+                "invalidation_conditions": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 10,
+                    "items": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 240
+                    }
+                },
+                "counterarguments": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 10,
+                    "items": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 400
+                    }
+                },
+                "mitigations": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 12,
+                    "items": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 400
+                    }
+                }
+            }
+        },
+        "validation_plan": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "checks",
+                "acceptance_criteria"
+            ],
+            "properties": {
+                "checks": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 12,
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "check",
+                            "method",
+                            "data_needed"
+                        ],
+                        "properties": {
+                            "check": {
+                                "type": "string",
+                                "minLength": 5,
+                                "maxLength": 140
+                            },
+                            "method": {
+                                "type": "string",
+                                "minLength": 10,
+                                "maxLength": 800
+                            },
+                            "data_needed": {
+                                "type": "string",
+                                "minLength": 3,
+                                "maxLength": 400
+                            }
+                        }
+                    }
+                },
+                "acceptance_criteria": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 8,
+                    "items": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 240
+                    }
+                }
+            }
+        },
+        "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 20,
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                    "kind",
+                    "source",
+                    "claim",
+                    "reliability"
+                ],
+                "properties": {
+                    "kind": {
+                        "type": "string",
+                        "enum": [
+                            "dataset",
+                            "paper",
+                            "news",
+                            "market_data",
+                            "user_note",
+                            "other"
+                        ]
+                    },
+                    "source": {
+                        "type": "string",
+                        "minLength": 3,
+                        "maxLength": 240
+                    },
+                    "claim": {
+                        "type": "string",
+                        "minLength": 10,
+                        "maxLength": 500
+                    },
+                    "quote": {
+                        "type": "string",
+                        "maxLength": 1200
+                    },
+                    "url": {
+                        "type": "string",
+                        "format": "uri"
+                    },
+                    "as_of": {
+                        "type": "string",
+                        "format": "date"
+                    },
+                    "reliability": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 5
+                    }
+                }
+            }
+        },
+        "gates": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "overall",
+                "results"
+            ],
+            "properties": {
+                "overall": {
+                    "type": "string",
+                    "enum": [
+                        "PASS",
+                        "FAIL",
+                        "NEEDS_REVIEW"
+                    ]
+                },
+                "results": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 12,
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                            "gate_id",
+                            "status",
+                            "reasons"
+                        ],
+                        "properties": {
+                            "gate_id": {
+                                "type": "string",
+                                "minLength": 2,
+                                "maxLength": 30
+                            },
+                            "status": {
+                                "type": "string",
+                                "enum": [
+                                    "PASS",
+                                    "FAIL",
+                                    "WARN"
+                                ]
+                            },
+                            "reasons": {
+                                "type": "array",
+                                "minItems": 0,
+                                "maxItems": 10,
+                                "items": {
+                                    "type": "string",
+                                    "minLength": 3,
+                                    "maxLength": 240
+                                }
+                            },
+                            "metrics": {
+                                "type": "object",
+                                "additionalProperties": {
+                                    "type": [
+                                        "number",
+                                        "string",
+                                        "boolean"
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+                "run_id",
+                "models",
+                "inputs_hash"
+            ],
+            "properties": {
+                "run_id": {
+                    "type": "string",
+                    "minLength": 4,
+                    "maxLength": 64
+                },
+                "models": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                        "reasoner",
+                        "synth",
+                        "verifier"
+                    ],
+                    "properties": {
+                        "reasoner": {
+                            "type": "string",
+                            "minLength": 2,
+                            "maxLength": 120
+                        },
+                        "synth": {
+                            "type": "string",
+                            "minLength": 2,
+                            "maxLength": 120
+                        },
+                        "verifier": {
+                            "type": "string",
+                            "minLength": 2,
+                            "maxLength": 120
+                        }
+                    }
+                },
+                "inputs_hash": {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 128
+                },
+                "notes": {
+                    "type": "string",
+                    "maxLength": 1200
+                }
+            }
+        },
+        "links": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "v34": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                        "tickers": {
+                            "type": "array",
+                            "items": {
+                                "type": "string",
+                                "maxLength": 20
+                            },
+                            "maxItems": 30
+                        },
+                        "universe_hint": {
+                            "type": "string",
+                            "maxLength": 120
+                        },
+                        "constraints_hint": {
+                            "type": "string",
+                            "maxLength": 240
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+c:\polymath\backend\temp_patch_v17\backend\polymath\maestro.py
+c:\polymath\backend\temp_patch_v17\backend\polymath\emergence\fallback_foundry.py
+c:\polymath\backend\temp_patch_v17\backend\polymath\emergence\regime_analogs.py
+c:\polymath\backend\temp_patch_v17\backend\polymath\news\theme_cluster.py
+c:\polymath\backend\temp_patch_v17\backend\polymath\research\evidence_bundle.py
+c:\polymath\backend\temp_patch_v17\backend\polymath\research\market_fetch.py

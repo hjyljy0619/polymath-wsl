@@ -1,0 +1,54 @@
+﻿node.exe :    Compiling polymath_pro v0.3.0 (C:
+\Polymath\desktop\src-tauri)
+위치 줄:1 문자:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Prog
+ram Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  
+     Compiling po...ktop\src-tauri):String) [  
+  ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandErr 
+   or
+ 
+error[E0308]: mismatched types
+   --> src\main.rs:47:19
+    |
+ 47 |               .envs([
+    |  ______________----_^
+    | |              |
+    | |              arguments to this method a
+re incorrect
+ 48 | |               ("POLYMATH_HOME".to_strin
+g(), home.to_string_lossy().to_string()),
+ 49 | |               ("POLYMATH_PORT".to_strin
+g(), "8000".to_string()),
+ 50 | |             ]);
+    | |_____________^ expected `HashMap<String,
+ String>`, found `[(String, String); 2]`
+    |
+    = note: expected struct `HashMap<String, St
+ring>`
+                found array `[(String, String);
+ 2]`
+note: method defined here
+   --> C:\Users\?쒖젙??.cargo\registry\src\index.
+crates.io-1949cf8c6b5b557f\tauri-1.8.3\src\api\
+process\command.rs:210:10
+    |
+210 |   pub fn envs(mut self, env: HashMap<Stri
+ng, String>) -> Self {
+    |          ^^^^
+help: call `Into::into` on this expression to c
+onvert `[(String, String); 2]` into `HashMap<St
+ring, String>`
+    |
+ 50 |             ].into());
+    |              +++++++
+
+For more information about this error, try `rus
+tc --explain E0308`.
+error: could not compile `polymath_pro` (bin "p
+olymath_pro") due to 1 previous error
+       Error failed to build app: failed to bui
+ld app

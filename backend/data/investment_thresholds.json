@@ -1,0 +1,25 @@
+{
+  "schema_version": "investment_thresholds.v1",
+  "updated_at": "2026-02-21T13:04:44",
+  "engine": "optuna_tpe+baseline_guard",
+  "trials": 80,
+  "best_loss": 0.0,
+  "baseline_loss": 0.0,
+  "thresholds": {
+    "risk_off_score_min": 6,
+    "risk_off_strong_hits_min": 3,
+    "risk_on_score_max": 1,
+    "risk_on_relief_hits_min": 1,
+    "buy_score_unit_min": 0.3,
+    "buy_liquidity_min": 0.5,
+    "actionable_score_unit_min": 0.3,
+    "actionable_accel_min": 0.48,
+    "neutral_accel_min": 0.55,
+    "risk_on_accel_min": 0.5,
+    "neutral_composite_min": 0.55,
+    "risk_on_composite_min": 0.48,
+    "risk_off_keep_count": 4,
+    "defensive_target_count": 3
+  },
+  "notes": "Loaded by EmergenceInvestPipeline from POLYMATH_INVESTMENT_THRESHOLDS_PATH or backend/data/investment_thresholds.json"
+}

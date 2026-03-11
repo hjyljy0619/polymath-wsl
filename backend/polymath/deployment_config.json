@@ -1,0 +1,719 @@
+{
+  "_SSOT_NOTE": "SAFETY LIMITS ARE DEFINED IN safety_constants.py - DO NOT ADD immutable_safety HERE",
+  "vix_thresholds": {
+    "_note": "[DEL-3 Fix] VIX 임계치 (하드코딩 제거용)",
+    "crisis": 30,
+    "risk_on": 15,
+    "fear": 35,
+    "panic": 45
+  },
+  "period_strategies": {
+    "_note": "v40 기간별 전략 설정",
+    "short_term": {
+      "rebalance_days": 5,
+      "stop_loss": 0.03,
+      "take_profit": 0.08,
+      "max_holding_days": 20,
+      "enabled": true
+    },
+    "mid_term": {
+      "rebalance_days": 20,
+      "stop_loss": 0.08,
+      "take_profit": 0.2,
+      "max_holding_days": 60,
+      "enabled": true
+    },
+    "long_term": {
+      "rebalance_days": 60,
+      "stop_loss": 0.15,
+      "take_profit": null,
+      "min_holding_days": 60,
+      "enabled": true
+    }
+  },
+  "meta_policy": {
+    "_note": "v40 메타 정책 설정 (Thompson Sampling)",
+    "enabled": true,
+    "learning_rate": 0.3,
+    "exploration_bonus": 0.05,
+    "regime_adjustments": true,
+    "indicator_adjustments": true
+  },
+  "canary_settings": {
+    "_note": "[P1-A] Canary 배포 설정 (코드 하드코딩 → config 이동)",
+    "canary_days": 14,
+    "auto_rollback_mdd": 0.10,
+    "min_trades": 5,
+    "success_sharpe_threshold": 0.3
+  },
+  "evolution_control": {
+    "_note": "진화 정책 제어 (감사 추적용)",
+    "shadow_cooldown_days": 30,
+    "max_monthly_attempts": 10,
+    "min_crisis_passes": 2,
+    "frozen_eval_months": 6
+  },
+  "adaptive_operations": {
+    "_note": "V21 적응형 운영 설정",
+    "vix_based_cooldown": {
+      "enabled": true,
+      "vix_high_threshold": 30,
+      "cooldown_multiplier_high": 2.0,
+      "vix_low_threshold": 15,
+      "cooldown_multiplier_low": 0.5
+    },
+    "regime_based_budget": {
+      "enabled": true,
+      "CRISIS": 0,
+      "RISK_OFF": 1,
+      "CAUTION": 2,
+      "RISK_ON": 3
+    }
+  },
+  "uncertainty_cut": 0.15,
+  "min_efficiency": {
+    "RISK_ON": 0.4,
+    "RISK_OFF": 0.7,
+    "default": 0.5
+  },
+  "scoring_weights": {
+    "trend": 3.0,
+    "quality_return": 3.5,
+    "downside_risk": 2.5
+  },
+  "regime_rules": {
+    "RISK_ON": {
+      "max_exposure": 1.0,
+      "min_score": 60,
+      "max_stocks": 7
+    },
+    "CAUTION": {
+      "max_exposure": 0.55,
+      "min_score": 70,
+      "max_stocks": 4
+    },
+    "RISK_OFF": {
+      "max_exposure": 0.45,
+      "min_score": 85,
+      "max_stocks": 2
+    },
+    "CRISIS": {
+      "max_exposure": 1.0,
+      "min_score": 95,
+      "max_stocks": 0
+    }
+  },
+  "pm_settings": {
+    "target_vol": {
+      "RISK_ON": 0.2,
+      "CAUTION": 0.15,
+      "RISK_OFF": 0.1,
+      "CRISIS": 0.05
+    },
+    "downside_corr_threshold": 0.8
+  },
+  "weights": {
+    "short": 0.2,
+    "mid": 0.5,
+    "long": 0.3
+  },
+  "tech_bonus": {
+    "rsi_overheat": 75,
+    "rsi_oversold": 30,
+    "ma_support_buffer": 0.03
+  },
+  "filter_thresholds": {
+    "atr_penalty_threshold": 0.5,
+    "atr_penalty_points": -10,
+    "gap_hard_drop_threshold": 0.08,
+    "rs_gate_min_ret_bear": 0.0,
+    "time_stop_days": 20
+  },
+  "asymmetry_thresholds": {
+    "penalty_severe": 0.8,
+    "penalty_mild": 1.0,
+    "bonus": 1.5
+  },
+  "mdd_duration_thresholds": {
+    "warning_days": 60,
+    "max_penalty": 25
+  },
+  "ten_filter_system": {
+    "tsmom": {
+      "min_ret_60d": 0.0,
+      "min_ret_120d": 0.0,
+      "min_ret_252d": -0.1,
+      "enabled": true
+    },
+    "quality": {
+      "min_roe": 0.05,
+      "max_debt_equity": 100,
+      "enabled": true
+    },
+    "value_caps": {
+      "max_per": 50,
+      "max_pbr": 6,
+      "enabled": true
+    },
+    "earnings_momentum": {
+      "threshold": 0.2,
+      "enabled": true
+    },
+    "crash_alert": {
+      "short_term_drop": -0.05,
+      "mid_term_gain": 0.05,
+      "enabled": true
+    },
+    "volume_confirmation": {
+      "accumulation_ratio": 1.5,
+      "distribution_ratio": 0.7,
+      "enabled": true
+    },
+    "high_52w": {
+      "far_threshold": -0.2,
+      "near_threshold": -0.05,
+      "enabled": true
+    },
+    "sector_rs": {
+      "weak_threshold": -0.05,
+      "strong_threshold": 0.05,
+      "enabled": true
+    },
+    "vix_regime": {
+      "threshold": 25,
+      "max_exposure": 0.3,
+      "enabled": true
+    },
+    "sortino": {
+      "use_downside_dev": true,
+      "enabled": true
+    }
+  },
+  "pro_features": {
+    "event_calendar": {
+      "days_ahead": 5,
+      "high_risk_days": 2,
+      "high_risk_penalty": 30,
+      "normal_penalty": 15,
+      "enabled": true
+    },
+    "edge_calculation": {
+      "fee_bps": 20,
+      "min_edge_pct": 0.01,
+      "negative_edge_penalty": 20,
+      "low_edge_penalty": 10,
+      "enabled": true
+    },
+    "risk_sizing": {
+      "cvar_weight": 0.4,
+      "atr_weight": 0.35,
+      "downside_beta_weight": 0.25,
+      "max_weight": 0.25,
+      "enabled": true
+    },
+    "score_calibration": {
+      "normalize_to_100": true,
+      "use_sigmoid_penalty": true,
+      "enabled": true
+    },
+    "data_quality_logging": {
+      "log_failures": true,
+      "print_disabled": true,
+      "enabled": true
+    }
+  },
+  "v36_adaptive": {
+    "adaptive_vol_cap": {
+      "base_cap": 0.4,
+      "relaxed_cap": 0.55,
+      "vix_threshold": 18,
+      "enabled": true
+    },
+    "momentum_decay_exit": {
+      "mom_20d_threshold": -0.02,
+      "weight_reduction": 0.5,
+      "enabled": true
+    },
+    "dynamic_satellite": {
+      "min_pct": 0.0,
+      "normal_pct": 0.2,
+      "max_pct": 0.35,
+      "enabled": true
+    },
+    "sector_leadership": {
+      "base_limit": 0.4,
+      "leader_limit": 0.55,
+      "enabled": true
+    }
+  },
+  "v37_defense_bucket": {
+    "defense_ratios": {
+      "RISK_ON": {
+        "stocks": 0.8,
+        "defense": 0.2
+      },
+      "CAUTION": {
+        "stocks": 0.4,
+        "defense": 0.6
+      },
+      "RISK_OFF": {
+        "stocks": 0.0,
+        "defense": 1.0
+      },
+      "CRISIS": {
+        "stocks": 0.0,
+        "defense": 1.0
+      }
+    },
+    "safe_haven_diversification": {
+      "cash_min_pct": 0.5,
+      "cash_max_pct": 0.7,
+      "cash_default_pct": 0.6,
+      "trend_assets_max": 2,
+      "enabled": true
+    },
+    "crisis_alpha_thresholds": {
+      "win_rate_min": 0.6,
+      "alpha_min": 0.001,
+      "use_penalty_instead_of_filter": true
+    },
+    "progress_rate_penalty": {
+      "bear_low_threshold": 0.5,
+      "bear_low_penalty": 15,
+      "bear_negative_penalty": 25,
+      "enabled": true
+    },
+    "entry_confirmation": {
+      "consecutive_days": 2,
+      "regime_transition_buffer": true,
+      "enabled": true
+    }
+  },
+  "regime_targets": {
+    "RISK_ON": {
+      "min_20d_ret": 0.02,
+      "min_progress_rate": 1.0
+    },
+    "CAUTION": {
+      "min_20d_ret": 0.01,
+      "min_progress_rate": 0.8
+    },
+    "RISK_OFF": {
+      "min_20d_ret": 0.005,
+      "min_progress_rate": 0.5
+    },
+    "CRISIS": {
+      "min_20d_ret": 0.0,
+      "min_progress_rate": 0.0
+    }
+  },
+  "regime_stabilization": {
+    "_note": "4순위: 레짐 안정화 - 자주 바뀌면 성능 악화 방지",
+    "enabled": true,
+    "min_hold_days": 5,
+    "hysteresis": {
+      "RISK_ON_to_CAUTION": {
+        "vix_threshold": 22,
+        "confirm_days": 2
+      },
+      "CAUTION_to_RISK_OFF": {
+        "vix_threshold": 28,
+        "confirm_days": 2
+      },
+      "RISK_OFF_to_CRISIS": {
+        "vix_threshold": 35,
+        "confirm_days": 1
+      },
+      "CRISIS_to_RISK_OFF": {
+        "vix_threshold": 30,
+        "confirm_days": 3
+      },
+      "RISK_OFF_to_CAUTION": {
+        "vix_threshold": 23,
+        "confirm_days": 3
+      },
+      "CAUTION_to_RISK_ON": {
+        "vix_threshold": 18,
+        "confirm_days": 3
+      }
+    }
+  },
+  "shadow_to_live_pipeline": {
+    "_note": "5순위: Shadow 점진 확대 - 백테스트 통과해도 실전 검증 필요",
+    "enabled": true,
+    "stages": [
+      {
+        "name": "canary",
+        "exposure_pct": 0.05,
+        "min_days": 7,
+        "max_mdd_allowed": 0.05
+      },
+      {
+        "name": "shadow_verify",
+        "exposure_pct": 0.0,
+        "min_days": 14,
+        "description": "Paper trade only"
+      },
+      {
+        "name": "mini_live",
+        "exposure_pct": 0.10,
+        "min_days": 14,
+        "max_mdd_allowed": 0.08
+      },
+      {
+        "name": "scale_1",
+        "exposure_pct": 0.25,
+        "min_days": 21,
+        "max_mdd_allowed": 0.10
+      },
+      {
+        "name": "scale_2",
+        "exposure_pct": 0.50,
+        "min_days": 30,
+        "max_mdd_allowed": 0.12
+      },
+      {
+        "name": "full",
+        "exposure_pct": 1.0,
+        "min_days": 0,
+        "description": "Full deployment"
+      }
+    ],
+    "rollback_on_mdd_exceed": true,
+    "rollback_to_stage": "shadow_verify",
+    "require_manual_approval_for_full": true
+  },
+  "uncertainty_penalty": 50,
+  "regime_penalty": 30,
+  "min_score": 50,
+  "tunable_params": {
+    "time_stop_days": {
+      "min": 10,
+      "max": 30,
+      "step": 5,
+      "current": 20
+    },
+    "min_score_risk_on": {
+      "min": 50,
+      "max": 70,
+      "step": 5,
+      "current": 60
+    },
+    "min_score_risk_off": {
+      "min": 70,
+      "max": 90,
+      "step": 5,
+      "current": 85
+    },
+    "min_score_crisis": {
+      "min": 85,
+      "max": 100,
+      "step": 5,
+      "current": 95
+    },
+    "vix_fear_threshold": {
+      "min": 30,
+      "max": 40,
+      "step": 2,
+      "current": 35
+    },
+    "vix_panic_threshold": {
+      "min": 40,
+      "max": 50,
+      "step": 2,
+      "current": 45
+    },
+    "crisis_alpha_min_winrate": {
+      "min": 0.45,
+      "max": 0.6,
+      "step": 0.05,
+      "current": 0.55
+    },
+    "mom_decay_threshold": {
+      "min": -0.05,
+      "max": 0.0,
+      "step": 0.01,
+      "current": 0.0
+    },
+    "progress_rate_min": {
+      "min": 0.3,
+      "max": 0.8,
+      "step": 0.1,
+      "current": 0.5
+    },
+    "target_vol_risk_on": {
+      "min": 0.15,
+      "max": 0.25,
+      "step": 0.02,
+      "current": 0.2
+    },
+    "target_vol_risk_off": {
+      "min": 0.05,
+      "max": 0.15,
+      "step": 0.02,
+      "current": 0.1
+    },
+    "mdd_penalty_threshold": {
+      "min": 0.08,
+      "max": 0.15,
+      "step": 0.01,
+      "current": 0.1
+    }
+  },
+  "evolution_settings": {
+    "enabled": true,
+    "change_budget_monthly": 2,
+    "min_improvement_pct": 5.0,
+    "cooldown_days": 7,
+    "train_years": 3,
+    "test_months": 6,
+    "min_windows_pass": 4,
+    "walkforward": {
+      "n_windows": 4,
+      "window_size_days": 180
+    },
+    "thresholds": {
+      "stress_mdd_max": 0.15,
+      "stress_vol_max_risk_on": 0.25,
+      "stress_vol_max_risk_off": 0.15,
+      "stress_vix_panic_min": 40,
+      "fitness_sharpe_good": 1.0,
+      "fitness_sharpe_great": 1.5,
+      "fitness_mdd_warning": 0.1,
+      "fitness_mdd_severe": 0.2,
+      "fitness_cvar_warning": 0.05,
+      "fitness_turnover_warning": 0.5,
+      "cvar_limit": 0.08
+    },
+    "auto_rollback_threshold": -5.0,
+    "last_evolution": "2025-12-30T09:21:40.713635"
+  },
+  "cost_model": {
+    "_note": "[P0-1 Fix] 표준 스키마: fee_bps, slippage_bps, turnover_multiplier",
+    "slippage_bps": 12.5,
+    "fee_bps": 1.5,
+    "turnover_multiplier": 1.0,
+    "last_updated": "2025-12-31T18:40:44.946509",
+    "source": "live_feedback_0.90"
+  },
+  "ai_deep_dive": {
+    "_note": "AI 심층분석 모듈 설정 (GPT-4 기반)",
+    "enabled": true,
+    "llm_provider": "openai",
+    "model": "gpt-4-turbo",
+    "max_tokens": 2000,
+    "temperature": 0.3,
+    "analysis": {
+      "top_k": 10,
+      "min_confidence": 0.6,
+      "confidence_warning_threshold": 0.7,
+      "auto_abstain_below": 0.5
+    },
+    "shadow_tracking": {
+      "enabled": true,
+      "top_n_for_shadow": 5,
+      "min_confidence_for_shadow": 0.6
+    },
+    "cache": {
+      "ttl_hours": 24,
+      "cache_dir": "ai_analysis_cache"
+    },
+    "reports": {
+      "output_dir": "ai_reports",
+      "formats": [
+        "excel",
+        "html",
+        "json"
+      ]
+    }
+  },
+  "evolution_constitution": {
+    "_note": "The Immutable Laws of Genius Trader V16",
+    "objective_function": "KPI_Score = Sharpe*0.4 + (1-MDD)*0.4 + (1-CVaR)*0.2",
+    "hard_gates": {
+      "mdd_limit": 0.15,
+      "cvar_limit": 0.10,
+      "turnover_limit": 5.0
+    },
+    "regime_coverage": [
+      "bull",
+      "bear",
+      "sideways"
+    ],
+    "cost_model": {
+      "slippage_bps": 5,
+      "commission_bps": 2
+    },
+    "safety_rails": {
+      "stop_loss": {
+        "min": 0.03,
+        "max": 0.20
+      },
+      "target_vol_risk_on": {
+        "max": 0.50
+      }
+    },
+    "version": "16.0"
+  },
+  "ai_committee_config": {
+    "_note": "7인 전문가 위원회 V7 (Self-Healing Prescription)",
+    "enabled": true,
+    "max_proposals_per_expert": 3,
+    "top_k_to_gate": 3,
+    "change_budget": 2,
+    "min_confidence": 0.5,
+    "enable_debate": true,
+    "debate_rounds": 3,
+    "adaptive_learning": true,
+    "treatments_scale": true,
+    "treatments_use_metrics": true,
+    "metrics_aggregation": "weighted",
+    "metrics_audit_enabled": true,
+    "metrics_suffix_weights": {
+      "20d": 0.2,
+      "60d": 0.4,
+      "bear": 0.4,
+      "default": 0.1
+    },
+    "version": "14.0"
+  },
+  "llm_candidate_proposer": {
+    "_note": "LLM 기반 후보 제안기 설정 - 값 제안 후 하드 제한으로 정규화",
+    "enabled": true,
+    "provider": "openai",
+    "model": "gpt-4-turbo",
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "timeout_seconds": 30,
+    "max_retries": 2,
+    "k_proposals": 8,
+    "max_params_to_change": "use_change_budget_monthly",
+    "max_step_multiplier": 2,
+    "allow_only_params_in_tunable_params": true,
+    "require_json_schema": true,
+    "require_rationale": true,
+    "log_prompt_and_response": true,
+    "fallback_to_random_on_error": true,
+    "risk_tier_overrides": {
+      "CRISIS": {
+        "max_step_multiplier": 1,
+        "k_proposals": 5
+      },
+      "RISK_OFF": {
+        "max_step_multiplier": 2,
+        "k_proposals": 6
+      },
+      "CAUTION": {
+        "max_step_multiplier": 2,
+        "k_proposals": 8
+      },
+      "RISK_ON": {
+        "max_step_multiplier": 3,
+        "k_proposals": 10
+      }
+    },
+    "failure_to_change_mappings": {
+      "gate3_worst_month": {
+        "priority_params": [
+          "target_vol_risk_on",
+          "mdd_penalty_threshold"
+        ],
+        "directions": {
+          "target_vol_risk_on": "decrease",
+          "mdd_penalty_threshold": "increase"
+        }
+      },
+      "gate3_crisis_mdd": {
+        "priority_params": [
+          "vix_fear_threshold",
+          "vix_panic_threshold"
+        ],
+        "directions": {
+          "vix_fear_threshold": "decrease",
+          "vix_panic_threshold": "decrease"
+        }
+      },
+      "gate2_oos_sharpe": {
+        "priority_params": [
+          "progress_rate_min",
+          "min_score_risk_on"
+        ],
+        "directions": {
+          "progress_rate_min": "increase",
+          "min_score_risk_on": "increase"
+        }
+      },
+      "turnover_warning": {
+        "priority_params": [
+          "time_stop_days"
+        ],
+        "directions": {
+          "time_stop_days": "increase"
+        }
+      }
+    }
+  },
+  "gate_hard_spec": {
+    "_note": "V19 Gate Hard Specification (Immutable Validation Standards)",
+    "walk_forward": {
+      "window_size_days": 252,
+      "step_size_days": 63,
+      "min_windows_pass": 4,
+      "require_all_pass": false
+    },
+    "oos_validation": {
+      "holdout_ratio": 0.2,
+      "min_oos_sharpe": 0.3,
+      "max_oos_mdd": 0.15
+    },
+    "regime_coverage": {
+      "required_regimes": [
+        "bull",
+        "bear",
+        "sideways"
+      ],
+      "min_samples_per_regime": 20,
+      "max_regime_drawdown": {
+        "bull": 0.10,
+        "bear": 0.20,
+        "sideways": 0.15
+      }
+    },
+    "cost_adjusted_metrics": {
+      "enabled": true,
+      "use_cost_model_from": "cost_model",
+      "min_net_sharpe": 0.2
+    }
+  },
+  "position_adjuster": {
+    "_note": "V19 Emergence-based Position Reduction Logic",
+    "enabled": true,
+    "emergence_rules": {
+      "level_0": {
+        "new_entry_budget": 1.0,
+        "position_reduction": 0.0,
+        "cash_buffer": 0.0
+      },
+      "level_1": {
+        "new_entry_budget": 0.8,
+        "position_reduction": 0.0,
+        "cash_buffer": 0.05
+      },
+      "level_2": {
+        "new_entry_budget": 0.5,
+        "position_reduction": 0.10,
+        "cash_buffer": 0.15
+      },
+      "level_3": {
+        "new_entry_budget": 0.0,
+        "position_reduction": 0.50,
+        "cash_buffer": 0.30
+      }
+    },
+    "defensive_order_generation": {
+      "enabled": true,
+      "order_type": "MARKET",
+      "priority": "SAFETY_FIRST"
+    }
+  }
+}

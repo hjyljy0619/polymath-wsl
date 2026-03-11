@@ -1,0 +1,91 @@
+{
+  "session_id": "session_20260105_135317",
+  "final_proposals": [
+    {
+      "role": "risk_manager",
+      "item": {
+        "changes": {
+          "target_vol_risk_on": 0.14400000000000002
+        },
+        "rationale": "V7 Gen (Seed 1767590368)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [
+          "Reduced target_vol_risk_on by 10% (TailRisk)"
+        ]
+      },
+      "score": 100.0,
+      "changes": {
+        "target_vol_risk_on": 0.15
+      },
+      "rationale": "[risk_manager] V7 Consensus | Rx: Reduced target_vol_risk_on by 10% (TailRisk)"
+    },
+    {
+      "role": "crisis_manager",
+      "item": {
+        "changes": {
+          "target_vol_risk_off": 0.07200000000000001
+        },
+        "rationale": "V7 Gen (Seed 1767593933)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [
+          "Reduced target_vol_risk_off by 10% (TailRisk)"
+        ]
+      },
+      "score": 100.0,
+      "changes": {
+        "target_vol_risk_off": 0.07
+      },
+      "rationale": "[crisis_manager] V7 Consensus | Rx: Reduced target_vol_risk_off by 10% (TailRisk)"
+    },
+    {
+      "role": "execution_specialist",
+      "item": {
+        "changes": {
+          "time_stop_days": 25
+        },
+        "rationale": "V7 Gen (Seed 1767592606)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": []
+      },
+      "score": 77.74712409993892,
+      "changes": {
+        "time_stop_days": 25
+      },
+      "rationale": "[execution_specialist] V7 Consensus"
+    }
+  ],
+  "rejected_proposals": [],
+  "total_proposals": 5,
+  "debate_log": [
+    "[Self-Healing] Generated 4 prescriptions from failures",
+    "  -> tail_risk: tighten_vol",
+    "  -> tail_risk: tighten_stop_loss",
+    "  -> turnover: increase_time_stop",
+    "  -> turnover: increase_rebalance"
+  ],
+  "failures_analyzed": {
+    "tail_risk": 1,
+    "turnover": 1
+  },
+  "prescriptions_generated": [
+    "tail_risk",
+    "tail_risk",
+    "turnover",
+    "turnover"
+  ]
+}

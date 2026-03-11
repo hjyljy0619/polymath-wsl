@@ -1,0 +1,33 @@
+{
+  "schema_version": "run_envelope.v1",
+  "run_id": "599457a2",
+  "created_at": "2026-01-28T16:56:52.319389",
+  "input": {
+    "user_message": "오늘의 창발적 내용은 뭐야?",
+    "pinned_context": "",
+    "image_ref": null
+  },
+  "routing": {
+    "intent": "chat",
+    "plan_label": "FAST → REASON → VERIFY → SYNTH",
+    "engines": null
+  },
+  "output": {
+    "answer_markdown": "# 🏆 [KR] AI 반도체 초격차 및 HBM4 상용화 수혜 전략 (Score: 70)\n\n## 💡 투자 논리 (Investment Thesis)\nKOSPI 5,000포인트 시대의 핵심 동력은 삼성전자의 HBM4 양산 성공과 AI 파운드리 부문의 글로벌 수주 확대에 있습니다. 현재 지수는 역사적 고점 부근이나, 글로벌 AI 인프라 수요가 공급을 지속적으로 상회하며 실적 기반의 밸류에이션 정당화가 이루어지는 강력한 강세장 국면으로 판단됩니다.\n\n## 🛡️ 리스크 관리 (Risk Plan)\n- **주요 리스크:: 글로벌 AI 거품론 확산에 따른 투심 악화, 지정학적 리스크로 인한 공급망 차질, 원/달러 환율 급변동에 따른 외국인 자금 이탈, 경쟁사의 차세대 메모리 기술 추격 속도 가속화, 미국 대선 결과에 따른 반도체 보조금 정책 변화, 글로벌 경기 침체로 인한 IT 세트 수요 위축\n- **무효화 조건:: 분기 영업이익 컨센서스 대비 20% 이상 하회 시, KOSPI 지수 5,000선 아래로 장기 이탈 시, 주요 고객사의 HBM 채택 취소 공시 발생 시\n\n## 👣 실행 계획 (Action Plan)\n- **진입 전략:: 현재가 기준 3% 이내 조정 시 분할 매수로 진입하며, 외국인과 기관의 동반 순매수가 유입되는 거래일을 활용함.\n- **분할 매수:: 직전 고점 돌파 및 분기 실적 가이드라인 상향 시 비중 20% 추가 매수\n- **손절 기준:: KOSPI 4800선 붕괴 시 손절\n- **목표가:: 목표 수익률 30% 달성 시 분할 익절\n- **보유 기간:: 6 - 12 months\n\n--\n**\n\n## 🔎 Evidence (근거) 요약\n- MarketSnapshot: ✅ 2026-01-28T16:56:19.574665 / source=yahoo_v7(+yfinance_fallback) / symbols=14개\n- NewsTop3 themes: {'KR': 3, 'US': 3, 'JP': 3, 'CN': 3, 'EU': 3}\n- Regime analogs: ✅ 2개 (과거-현재 연결 힌트)\n- v34 status: ✅ candidates=0 / candidates=0 → 오늘 스크리너 미실행/후보없음/파싱 실패 가능 / 마지막 v34 파일이 51h 전(오늘 최신 아님 가능)\n- Outcome feedback: ✅ recent=20 (아이디어 '성과' 학습 신호)",
+    "package": {
+      "schema_version": "idea_package.v1",
+      "evidence": {
+        "schema_version": "evidence_bundle.v1",
+        "items": [],
+        "bundle_id": null,
+        "created_at": null,
+        "market": null,
+        "regime": null,
+        "dq_score": null,
+        "constraints": null
+      },
+      "idea_cards": [],
+      "gate_report": null
+    }
+  }
+}

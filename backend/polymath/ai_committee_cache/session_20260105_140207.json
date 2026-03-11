@@ -1,0 +1,220 @@
+{
+  "session_id": "session_20260105_140207",
+  "session_date": "2026-01-05 14:02",
+  "final_proposals": [
+    {
+      "role": "risk_manager",
+      "item": {
+        "changes": {
+          "target_vol_risk_on": 0.14400000000000002
+        },
+        "rationale": "V14 Gen (Seed 1767591281)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [
+          "Reduced target_vol_risk_on by 10.0% (x1)"
+        ],
+        "metrics_audit": {
+          "TAIL_RISK": {
+            "contributors": [
+              {
+                "key": "mdd_bear",
+                "val": 0.15,
+                "thr": 0.1,
+                "excess": 0.4999999999999999,
+                "weight": 0.4
+              }
+            ],
+            "score": 0.19999999999999996
+          },
+          "TURNOVER": {
+            "contributors": [
+              {
+                "key": "turnover_60d",
+                "val": 5.0,
+                "thr": 3.0,
+                "excess": 0.6666666666666666,
+                "weight": 0.4
+              }
+            ],
+            "score": 0.26666666666666666
+          },
+          "WHIPSAW": {
+            "contributors": [],
+            "score": 0.0
+          }
+        },
+        "metrics_audit_summary": {
+          "TAIL_RISK": {
+            "severity_score": "0.20",
+            "top_contributor": "mdd_bear",
+            "count": 1
+          },
+          "TURNOVER": {
+            "severity_score": "0.27",
+            "top_contributor": "turnover_60d",
+            "count": 1
+          }
+        }
+      },
+      "score": 98.40225178920477,
+      "changes": {
+        "target_vol_risk_on": 0.15
+      },
+      "rationale": "[risk_manager] V14 | Rx: Reduced target_vol_risk_on by 10.0% ... | Audit: TAIL_RISK, TURNOVER"
+    },
+    {
+      "role": "execution_specialist",
+      "item": {
+        "changes": {
+          "time_stop_days": 35
+        },
+        "rationale": "V14 Gen (Seed 1767592643)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [
+          "Added +5d to TimeStop (x1)"
+        ],
+        "metrics_audit": {
+          "TAIL_RISK": {
+            "contributors": [
+              {
+                "key": "mdd_bear",
+                "val": 0.15,
+                "thr": 0.1,
+                "excess": 0.4999999999999999,
+                "weight": 0.4
+              }
+            ],
+            "score": 0.19999999999999996
+          },
+          "TURNOVER": {
+            "contributors": [
+              {
+                "key": "turnover_60d",
+                "val": 5.0,
+                "thr": 3.0,
+                "excess": 0.6666666666666666,
+                "weight": 0.4
+              }
+            ],
+            "score": 0.26666666666666666
+          },
+          "WHIPSAW": {
+            "contributors": [],
+            "score": 0.0
+          }
+        },
+        "metrics_audit_summary": {
+          "TAIL_RISK": {
+            "severity_score": "0.20",
+            "top_contributor": "mdd_bear",
+            "count": 1
+          },
+          "TURNOVER": {
+            "severity_score": "0.27",
+            "top_contributor": "turnover_60d",
+            "count": 1
+          }
+        }
+      },
+      "score": 71.82782719513415,
+      "changes": {
+        "time_stop_days": 30
+      },
+      "rationale": "[execution_specialist] V14 | Rx: Added +5d to TimeStop ... | Audit: TAIL_RISK, TURNOVER"
+    },
+    {
+      "role": "regime_trader",
+      "item": {
+        "changes": {
+          "vix_panic_threshold": 47,
+          "vix_fear_threshold": 37
+        },
+        "rationale": "V14 Gen (Seed 1767591622)",
+        "target_kpi": "score",
+        "criticisms": [],
+        "revision_history": [],
+        "consensus_score": 0.0,
+        "status": "pending",
+        "original_proposer": "",
+        "prescriptions_applied": [],
+        "metrics_audit": {
+          "TAIL_RISK": {
+            "contributors": [
+              {
+                "key": "mdd_bear",
+                "val": 0.15,
+                "thr": 0.1,
+                "excess": 0.4999999999999999,
+                "weight": 0.4
+              }
+            ],
+            "score": 0.19999999999999996
+          },
+          "TURNOVER": {
+            "contributors": [
+              {
+                "key": "turnover_60d",
+                "val": 5.0,
+                "thr": 3.0,
+                "excess": 0.6666666666666666,
+                "weight": 0.4
+              }
+            ],
+            "score": 0.26666666666666666
+          },
+          "WHIPSAW": {
+            "contributors": [],
+            "score": 0.0
+          }
+        },
+        "metrics_audit_summary": {
+          "TAIL_RISK": {
+            "severity_score": "0.20",
+            "top_contributor": "mdd_bear",
+            "count": 1
+          },
+          "TURNOVER": {
+            "severity_score": "0.27",
+            "top_contributor": "turnover_60d",
+            "count": 1
+          }
+        }
+      },
+      "score": 69.71301946055817,
+      "changes": {
+        "vix_panic_threshold": 48,
+        "vix_fear_threshold": 38
+      },
+      "rationale": "[regime_trader] V14 | Audit: TAIL_RISK, TURNOVER"
+    }
+  ],
+  "rejected_proposals": [],
+  "total_proposals": 4,
+  "debate_log": [
+    "[Self-Healing] Generated 4 prescriptions",
+    "  -> TAIL_RISK: tighten_vol (x1) - Severity 0.20 (Top: mdd_bear)",
+    "  -> TAIL_RISK: tighten_stop_loss (x1) - Severity 0.20 (Top: mdd_bear)",
+    "  -> TURNOVER: increase_time_stop (x1) - Severity 0.27 (Top: turnover_60d)",
+    "  -> TURNOVER: increase_rebalance (x1) - Severity 0.27 (Top: turnover_60d)"
+  ],
+  "failures_analyzed": {
+    "TAIL_RISK": 1,
+    "TURNOVER": 1
+  },
+  "prescriptions_generated": [
+    "TAIL_RISK:1",
+    "TAIL_RISK:1",
+    "TURNOVER:1",
+    "TURNOVER:1"
+  ]
+}

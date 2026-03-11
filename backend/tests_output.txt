@@ -1,0 +1,16 @@
+
+# 🏆 [KR] Test Card
+status: WATCH
+
+## 🎯 제안 테마
+- ThemeA
+
+## 📌 근거 (Evidence)
+- 005930.KS: price=70000 KRW
+- KOSPI [스냅샷 필요] reached.
+
+## 🔗 v34 연계
+- v34 result: NO_FILE
+
+NOTES:
+['카드 수가 1개로 부족합니다. 4개 카드로 보완이 필요합니다.', '지수 레벨(KOSPI 5,000)이 스냅샷에 없어 치환했습니다.']
